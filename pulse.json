@@ -1,7 +1,90 @@
 {
   "version": 1,
-  "updated": "2026-11-26T21:59:21Z",
+  "updated": "2026-12-01T03:17:23Z",
   "events": [
+    {
+      "id": "f068d9e6edc48f70",
+      "date": "2026-12-01",
+      "kind": "announcement",
+      "title": "SpaceX picks Bloom Energy fuel cells to power a 4.3-gigawatt AI data center in Texas",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TX",
+      "mw": 4300.0,
+      "facilityId": null,
+      "sourceName": "Crypto Briefing",
+      "sourceURL": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaUnJwcjRIOVh6ZDdHRkZFcTJ1MU5fODBuYTMtOFhwa2pkd1pzd1NGSG9WRHl4ZUl5RDllVGhZLXBQVHE4bHVmSEVWUVEwZkdPYTJvdGhMVlhuX1Z2THR6ZnpvY3hNWGk2SVk4TmtWVVBIblVDTnc?oc=5"
+    },
+    {
+      "id": "9e8e01b8c9846898",
+      "date": "2026-11-30",
+      "kind": "announcement",
+      "title": "Elon Musk Hails SpaceX’s Nearly 1-Gigawatt Power Boost for Colossus 2, Says Starbase Is Moving Faster: ‘We Have an Epic Team Already There’",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 1000.0,
+      "facilityId": null,
+      "sourceName": "TradingView",
+      "sourceURL": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbTZMM0JiUE5SSVBBLWpQc3VLVmQ3U0Z5N0JyUk1kMzlQc042UEx2aEVMNjZ3Z2dWbThvZmZMN2hST05abWo3ZXQzZEE4WHF1Vm10ZGxZTlp5UzViZnhPejVjMFdidnFnTVRMTkxpWHV4Y2ZGbGNmbFBVNWRjR0tFRHJoc3BCMnJxZFhkODdURWlUVE5zYmFuRGVweEgwRzdTdlZXNFV2aW82cUk0ZHBXTXAxcklESmRZNHZ5bjFqLUltRVM5a05tay1HaDNXSnl1M0tqS1NsZXRYMmtXZVlETmlIVjVFNFROSGczSjJBYWF0cFJBaG9FU082YnlCY1JnN0VnTnR6N192bVBUVkkteTVlV0NyUk1xQXdtMFlvNA?oc=5"
+    },
+    {
+      "id": "f36453a484870a3b",
+      "date": "2026-11-30",
+      "kind": "announcement",
+      "title": "President Lee Jae Myung joined GS Group chairman Huh Tae-soo to break ground on a 2.4-gigawatt AI data center campus in Donghae that GS says",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 2400.0,
+      "facilityId": null,
+      "sourceName": "CPG Click Oil and Gas",
+      "sourceURL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUEwTjB1anpjeUhJakZfT0ptYVU3OV8tSDhCTW9LbnBEQi1wVVl0cEtSUWZkNzBJNFlDM0RXTjdSMkdQMkhLVWtHOEpySUY2Wm02VzFYX2tmcmthN2EzVW1XdXIzSndGM0h2dzczdEQ2ck0xT0ZvZ2R6VXZyUUdXTFZn?oc=5"
+    },
+    {
+      "id": "4a4c7e5c73c808fa",
+      "date": "2026-11-30",
+      "kind": "announcement",
+      "title": "Samsung Heavy Industries Seeks Order for 100-Megawatt Floating Data Center",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 100.0,
+      "facilityId": null,
+      "sourceName": "www.tokenpost.com",
+      "sourceURL": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kN1lDTW9uS0Q4amtQTUZGcklTdDRRVEhGOFpVcE9XSGh0dUFvSWtxLXBTVlRUUzRTRWIwdkFuTFREVmVNdmRReWNtTzNtTTNId1pmblpLRmlTVUk?oc=5"
+    },
+    {
+      "id": "f9221523ad9b7d26",
+      "date": "2026-11-29",
+      "kind": "announcement",
+      "title": "800-Megawatt Data Center Gas Plant Moving Forward in Central Ohio",
+      "detail": "",
+      "builders": [],
+      "stateCode": "OH",
+      "mw": 800.0,
+      "facilityId": null,
+      "sourceName": "Columbus Underground",
+      "sourceURL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdW9yU0h5RzNCRDB5c0tTVlBsbUhVaUVlNnN2TG5GbDJ0Z29ZWjA2bTRwUzMyX2U3cnVfNV9xNmNObWZscDdyU3pzLXZIYVIzYldDY181QU8wNDRpZEFWNVRYQjVSdEQtV2dKT2hEYVlnVl9VVUVHRGxmdm5fb01XVnAxejdHLXpSQXJRenhtV0R1ekgtaUkzUkdNdmlPNDd5X0lxUQ?oc=5"
+    },
+    {
+      "id": "2797d3e60d1872bc",
+      "date": "2026-11-29",
+      "kind": "policy",
+      "title": "Google halts data centers in Belgium, Virginia amid regulatory issues",
+      "detail": "",
+      "builders": [
+        "Google"
+      ],
+      "stateCode": "VA",
+      "mw": null,
+      "facilityId": null,
+      "sourceName": "Crypto Briefing",
+      "sourceURL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenhmaGtHR0NPRExYeHZwMXZsM1lmbnI0TEM3OFBRaDhMSElDUVAtRGRhNzdOMXFPV0tMaVZTVlpqcU5DLXhaenp0VGdENE5KeVZ2enpLNGZzWEc5ZnMxMHhVNVdBNFJMck9teE9OSGRRMG9lYVlNRnFnS24yUUN0bUlvcFBwa2lraTdHQ1hUTmhvWDBDY3c5RzJoWkg?oc=5",
+      "policy": {
+        "status": "stalled"
+      }
+    },
     {
       "id": "12b6a5cdbcb2dd11",
       "date": "2026-11-26",
@@ -1588,93 +1671,6 @@
       "facilityId": null,
       "sourceName": "tomshardware.com",
       "sourceURL": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOQVVHZWh5SnlEaFlldzBBMnBoOWlhYmR0TVdmeF80cEthelhvamhuVEZtX1NUQXAzZlByWnJMRktGaDNFZGJHajRaR05kVzZ1NlM3Zk1JZXloS1NyUEc4amxOeS1OV1l5VzN6cnNPbTRQZndrYVJpZFIxWUpUanl2Tjk1TEZhZG5OQktncEgxMWE1NGhoWEFiY1kyR3Y1MWp1NWlXaDRqbjU2Zlo1a216TTRUWERBN1d4ejNiZEZXQ3M0allhazRod01VZVhCaEhJSXBtVjdaQU4yU1dkdVlfbU5pRl9JZVBRd1dHY1hkcllUYlVYRFZGX2NFVmN6UXVXZy1fSHFudHo2XzBqTW43Y1prZ3htc1dnMXlfcDlQd2h3bWdseVZfZW15NzVOeEloZTBVaGhqUTBPY1VEX29taC1iVDduUFgtalNWVVF6Z2t6UQ?oc=5"
-    },
-    {
-      "id": "31be1111cf01ee72",
-      "date": "2026-09-21",
-      "kind": "announcement",
-      "title": "Kodiak Gas Services to supply 76MW of behind-the-meter gas power to West Texas data center",
-      "detail": "",
-      "builders": [],
-      "stateCode": "TX",
-      "mw": 76.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/kodiak-gas-services-to-supply-76mw-of-behind-the-meter-gas-power-to-west-texas-data-center/"
-    },
-    {
-      "id": "37a3ad23fc61fb78",
-      "date": "2026-09-21",
-      "kind": "policy",
-      "title": "SpaceX Sidesteps Data Center Moratorium In Texas - Amazon.com (NASDAQ:AMZN), Caterpillar (NYSE:CAT)",
-      "detail": "",
-      "builders": [
-        "Amazon"
-      ],
-      "stateCode": "TX",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Benzinga",
-      "sourceURL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGhiTS1WUnlmaEc4LW1GMW9WNDlRdnZ0TW5rRWozMmNHU2VyNmlLdzNKaGNvb3NQeVk1ODF2NERYdDVZMjRtT0hUY2dteExYNll3bEF6TjE0bHZ3a3FVYUZmaWUtaFU3aFRIOVBrdVRHRjFZb1ZLZTA5LTh1ZE9tcENTT1NjMUF1cXhldTVaRVpzWThaMUNlVzl4TlVzV1JKcks2Mw?oc=5"
-    },
-    {
-      "id": "7ef73f983cf725b9",
-      "date": "2026-09-21",
-      "kind": "announcement",
-      "title": "Google-backed battery storage pilot in Texas demonstrates how BESS can improve hourly carbon-free matching for data centers",
-      "detail": "",
-      "builders": [
-        "Google"
-      ],
-      "stateCode": "TX",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/google-backed-battery-storage-pilot-in-texas-demonstrates-how-bess-can-improve-hourly-carbon-free-matching-for-data-centers/"
-    },
-    {
-      "id": "1fd706da4bff05cf",
-      "date": "2026-09-21",
-      "kind": "announcement",
-      "title": "Prysmian, Rio Tinto to supply Amazon data center in Ohio with low-carbon aluminum",
-      "detail": "",
-      "builders": [
-        "Amazon"
-      ],
-      "stateCode": "OH",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/prysmian-rio-tinto-to-supply-amazon-data-center-in-ohio-with-low-carbon-aluminum/"
-    },
-    {
-      "id": "e0c0cf76e0b86e68",
-      "date": "2026-09-18",
-      "kind": "policy",
-      "title": "Developer wins ruling to build 750-megawatt data center in Chatham despite moratorium",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 750.0,
-      "facilityId": null,
-      "sourceName": "The Business Journals",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXl1ZUFkaTVBbVhHT2RsakpCUlJEWm1VTVNpX2U3Q2NnUWhoV1NoUlRsdnc2M0hBZmxfRVA1TDJHeVFOejFCTFB4cTdRRWpkakxFVG9pdTRMUVN0VW8xTVNDUXhjaFdCRGI3TlJwc3B5WVVmdjB1Wm5qalUxbTFkaUZEMEg4aTlDNWRZLWlleHBpanJIVmJYM1J4UGZpdk5UdTAw?oc=5"
-    },
-    {
-      "id": "fc6dba6146b43317",
-      "date": "2026-09-17",
-      "kind": "policy",
-      "title": "Massena votes down proposed data center moratorium in split vote; clears way for NCCS’s 400 MW facility",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 400.0,
-      "facilityId": null,
-      "sourceName": "North Country Now",
-      "sourceURL": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPalZQeEpaT1BJT3NPdGhVOU9ndERjSzVnaHJhSU5BWlI0MkE4NTFCOXFtUDk5aWo4VlBPN0ZIY2FsYWUwa3h2UEh2dVBzdTBMY2FhVUlQdmZBdHc5WElUUnU4QUswRzBpNkpzRFpucnp2V05haUMzRVpkc2tVLUlzM2JfT0dBZ2t3a25WNkRPXzJEbkoyRS1TX1lFVE5ZeXA3VEFGNXRoWU44OVVZNEk0MThTWmx4dXY2T3VlMkpnZk1IU1FOVnhGRTVsMV9zSmE3?oc=5",
-      "policy": {
-        "status": "introduced"
-      }
     }
   ]
 }

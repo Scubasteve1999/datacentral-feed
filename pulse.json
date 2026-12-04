@@ -1,7 +1,91 @@
 {
   "version": 1,
-  "updated": "2026-12-01T03:17:23Z",
+  "updated": "2026-12-04T08:11:56Z",
   "events": [
+    {
+      "id": "2f1176e283101cbc",
+      "date": "2026-12-03",
+      "kind": "announcement",
+      "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+      "detail": "",
+      "builders": [
+        "OpenAI"
+      ],
+      "stateCode": "TX",
+      "mw": 300.0,
+      "facilityId": null,
+      "sourceName": "Data Center Dynamics",
+      "sourceURL": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWFwcGtaQ0tncEZhSEw4MERoVDVoLWtoQ2VkY1pEbnhYd1ptbXhPbXROX3VCVXZqUHAwUks0RjhvQi1LM3QxX1YyQ2NmSmR5VjJDZkZrYnVYaktlQVZIaUZHNjdZbW00d3k5SnpEaEVjY0J3VUJpRHBhYzFRNlRiRF9NMWkxTWlmbzN0YTM1Z21tOEdKdU5FMWhqWUVucGVibXBqdWRxRHhjSmJnQVpVakRrbDdiV2g2ajUzNEVHRHhFYUs0WGt3NFQ2Vlo0ZTZieC12RzNVa1FlMWFNY1lKc3puUi16SzBBdnc?oc=5"
+    },
+    {
+      "id": "cdd3f545db18e529",
+      "date": "2026-12-03",
+      "kind": "announcement",
+      "title": "ERock Will Supply Generators for 486-MW Texas Data Center Campus",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TX",
+      "mw": 486.0,
+      "facilityId": null,
+      "sourceName": "POWER Magazine",
+      "sourceURL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWmJxb25MMHlfTUNpMEVhQ2NRX3JRM090cnVyUGpYYm9ZYk1DLTJUTjFmUlVTMFE0UFMzREVTR2RQZ3ZpRWZzdUYwU21oc1ZEU2FRQWRvYXNPa1phV0NteDVpejU4Smd6NEt4Mzh3cHNteURkU1U4SlA3dmpHV2lTQjRuNl9FcGQ4MFdwdTlTV0lndlJw?oc=5"
+    },
+    {
+      "id": "7384adc806230a18",
+      "date": "2026-12-03",
+      "kind": "announcement",
+      "title": "Google Georgia Data Center: $17 Billion Campus Announced With Power Cost Pledge, No Megawatt Figure",
+      "detail": "",
+      "builders": [
+        "Google"
+      ],
+      "stateCode": "GA",
+      "mw": null,
+      "facilityId": null,
+      "sourceName": "Tech Times",
+      "sourceURL": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNldsWlBPZmpZeFI0aHBBLWV2WjFsWTVMTXV6ZWJlRHdTWkhRV0MyYkp3RnZMcVVRTEVIc3JCRTNiY012OWIxVGxRRWxnQkJFa1haMzZUSGUxbEU5SHJlLTBCY2xVT1MxN1FPamYtRG1ieV8xYV9vZU55b25MRkZxWDMzLVhsVEM3aEF3Y012eDJLZEdhNHpRcFk1ZGFRbGdWNUxaeXpVOXpzV1NLdWN0VWJjYk81VDRNNlJocEpKMlNIbkJyN1ZpampyZ3pfU096em5oUlhTWGhUMldoMllF?oc=5"
+    },
+    {
+      "id": "935afc5422a82468",
+      "date": "2026-12-01",
+      "kind": "announcement",
+      "title": "Siemens, Nvidia and STULZ Plan 100-Megawatt AI Data Center Expansion Blueprint",
+      "detail": "",
+      "builders": [
+        "Nvidia"
+      ],
+      "stateCode": null,
+      "mw": 100.0,
+      "facilityId": null,
+      "sourceName": "TradingView",
+      "sourceURL": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUG50UVlWRmMtZzlYejdEZGVNSmtsLVZuemxSV3R6YUxLdEFaR3VPYVNzdHVZSzNmU1dKel8tV1U2TTRObzlLNlBRQmxRRVJ5WS0xV0xJeWRBZGhJa2RHbXhVMl9PdmJ0ZDNBc0d5OUdRUmw4cndfLWxRZWRTYlBFTjVHYWdacDd5SkkwNjdGYmxLNHAtUHBCRHZaT21fOTJ4eFdrUWp4b1lOTTFSbXlfMDVXMmpONU90cHRISWJoMW5jTmNORHlGazdzUGJ3MjYyZFpJc2hYTQ?oc=5"
+    },
+    {
+      "id": "bb0022c66bacb58f",
+      "date": "2026-12-01",
+      "kind": "announcement",
+      "title": "Cushman & Wakefield Brokers Sale of 11-Megawatt Data Center in Scottsdale, Arizona",
+      "detail": "",
+      "builders": [],
+      "stateCode": "AZ",
+      "mw": 11.0,
+      "facilityId": null,
+      "sourceName": "Business Wire",
+      "sourceURL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbTB5andCeGxDdE9mWG1lcXNvY2U1YURieE14N3V6NDFJV3h1dzdSZTF1RUhtb3dyWEFrWjhMNWNTRkZ0VjF5OGFNMFJXX0tjNXg1UE81Qk5RVm5OcnQzUk1hUmNfd1NST2dvM1hqNTU4WmRkb183S05zemM2Mm1RTldETDhCV0dUanE1aGg1UzNSREYtSHA0em8wdmpJbzEzbkhCSUxLRUd4M0xScFZsTUZQcmJWT2JfMU12cktTM1dYcUlGbzl1bDU3bnRkUlIyYXc?oc=5"
+    },
+    {
+      "id": "84782279f1a27a33",
+      "date": "2026-12-01",
+      "kind": "grid",
+      "title": "Tennessee Valley Authority connects SpaceXSI's 1.2GW Colossus 2 data center to its grid",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TN",
+      "mw": 1200.0,
+      "facilityId": null,
+      "sourceName": "Data Center Dynamics",
+      "sourceURL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWmJpbkZsWm5ZNUtWcnEydHl3Z2ZES0ZjNllYVWVTNDl1c1p1RVR0d2JFZ05mQ0JtUWtNZ241QWFJZG14WnNPcGNXMTl1Smc5eVJfQ2lDaTFJbkl1Q2pnLWI2QUNvYU5XaU44MUFkMkZCcUxQUWdBbUlCbW1jajIyb3dMaUtTOTVJVUx6LWs4YU5feHpGNUxtTjlHXzZxRzlPdjVTbnMwdzZPQnk4SVlUeTFMS1lHcXB6eG1yYW8yLUhzM29OdHU1VA?oc=5"
+    },
     {
       "id": "f068d9e6edc48f70",
       "date": "2026-12-01",
@@ -1586,91 +1670,6 @@
       "facilityId": null,
       "sourceName": "Engineering News-Record",
       "sourceURL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYm90UDRMNDgtaG5WbVpJYzBUWUxwSHNMQ2ppdHlqNS1lYWFuRUNtb1RvZWx4YkJMSW1LbWU3VXNKS0xvMHVBRDFCWm1QdjdrZXhaOTUyNXdZbXRKNDRzSWdBWGhfcDNIQWxPYUlpdkRkd1NHMmd5YV80NHZjQURtSzJiTGRQazVRbmdldUFRc2VaRVlQa1AwMzZkSUU?oc=5"
-    },
-    {
-      "id": "7f1de870d0b7396b",
-      "date": "2026-09-23",
-      "kind": "announcement",
-      "title": "Anthropic in Talks for 1-Gigawatt Data Center Lease With Apollo-Backed Developer",
-      "detail": "",
-      "builders": [
-        "Anthropic"
-      ],
-      "stateCode": null,
-      "mw": 1000.0,
-      "facilityId": null,
-      "sourceName": "The Information",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXRsOGVIV1c0LUJuY0lJbkpick8xZV9lajkwVkNpcGtsalg2OXc3ZC1GSUxlb21ITEp4a28zbmUxZTRiVjRXcG9mZ2RTWG1BX0dPWHAyUDA3eTVwTjZ4RXdjQlk2eEZqd1duUU1pdVRxZGwyeDlNVFFkU1NOX3NySVRobUtqOG1iX3p3?oc=5"
-    },
-    {
-      "id": "e01942b9c53caf02",
-      "date": "2026-09-23",
-      "kind": "grid",
-      "title": "Newark office landlord eyes data center, finance users after activating 14-megawatt substation",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 14.0,
-      "facilityId": null,
-      "sourceName": "Real Estate NJ",
-      "sourceURL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVhURXhYaHpqM3ZCTHgydU1kUEllSkdPLUI2UHpfbHZ2WmRQU0d5RkxtMl9mS0tWTzJoYk9EeUp6OE05NVlJNjZ0WmZwZXNTRHEyNS15RE9qUldtc3dHSHRnWkVSY3lwdzQ3eHFzazlVVm5qZHR4UW9LRTQ5XzZNWXNOVy1LWUphdjdDZm55ZVdOdURBVjJEUFVoV1FkOVFaSENrbExqZXA2S2psTFE2VVpB?oc=5"
-    },
-    {
-      "id": "c7065e31d54ec9bd",
-      "date": "2026-09-23",
-      "kind": "announcement",
-      "title": "2G Energy Books 275 MW Order for Energy Vault AI Data Center Power",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 275.0,
-      "facilityId": null,
-      "sourceName": "Unite.AI",
-      "sourceURL": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFhHWWx1SFpRdHB4TWhELXpJaFEyTTFUZWJJeVl0WVduZW9YcXJEVEN2bk1Sb2daRWV4el9IWlJyMWNwWFpSWWJiNHpCck04VHdieGhLdU43VUVoYVBBd2pkU3pHMkVnaDM5TDlkRmVfSjZNMmRMd1dDRUZIak5laTJ2QWdSdE50b2lNM0hRU09xUQ?oc=5"
-    },
-    {
-      "id": "75ca97c8f58e4581",
-      "date": "2026-09-23",
-      "kind": "announcement",
-      "title": "Google's \"Fair Share Plus\" data center deal with Entergy sparks Arkansas ratepayer concerns",
-      "detail": "",
-      "builders": [
-        "Google"
-      ],
-      "stateCode": "AR",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "pv magazine USA",
-      "sourceURL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWW1sanNIdTZ4RDBoQ3lQV0dUZ3pKVVdKaW03dzZlMlNhVXktWFR4WU5VQktPczd6NG1jek5qWXI4ZUQzeWd6cXRVSEJoNE02WHhHSmNVSENWekRDQjZFZWRweEJtR2ZQQ2ZFOHdNZFJWblpNN2hVNVZaUzg2czBDT0Q0RTZMYkJ1S1lDQUJUdWhDckZsalFlUFFIdUQ0dGkydEFuWnF0NU92dWsyVkdaVjJyQVRRNkE5QjkwN0hJLXpjWkZpMG40?oc=5"
-    },
-    {
-      "id": "6c4c494742a20835",
-      "date": "2026-09-22",
-      "kind": "grid",
-      "title": "BDx Breaks Ground on 640MW AI Data Center in West Java, Backed by 845MVA of Secured Grid Power",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 640.0,
-      "facilityId": null,
-      "sourceName": "sg.finance.yahoo.com",
-      "sourceURL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjI4dHhIQmwzNHdCMm1ZMGhlV3Jld0txRXh5d0dTaEVnSE81ODhISmRfeF8tY0tfRjdpcjN4NElKeXBZa0p5V2U2WUhZb1BwZzB0Zm1Ha2ZtTWdlcVVrY2h4bVZmV2htaDJldF9mOFcxSmQwdmZPeE9hei1ralptbQ?oc=5"
-    },
-    {
-      "id": "29c09ee84dadaf39",
-      "date": "2026-09-22",
-      "kind": "announcement",
-      "title": "OpenAI and Anthropic scramble for smaller data centers as massive gigawatt projects lag — 20-30 MW facilities to provide capacity as mega st",
-      "detail": "",
-      "builders": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "stateCode": null,
-      "mw": 30.0,
-      "facilityId": null,
-      "sourceName": "tomshardware.com",
-      "sourceURL": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOQVVHZWh5SnlEaFlldzBBMnBoOWlhYmR0TVdmeF80cEthelhvamhuVEZtX1NUQXAzZlByWnJMRktGaDNFZGJHajRaR05kVzZ1NlM3Zk1JZXloS1NyUEc4amxOeS1OV1l5VzN6cnNPbTRQZndrYVJpZFIxWUpUanl2Tjk1TEZhZG5OQktncEgxMWE1NGhoWEFiY1kyR3Y1MWp1NWlXaDRqbjU2Zlo1a216TTRUWERBN1d4ejNiZEZXQ3M0allhazRod01VZVhCaEhJSXBtVjdaQU4yU1dkdVlfbU5pRl9JZVBRd1dHY1hkcllUYlVYRFZGX2NFVmN6UXVXZy1fSHFudHo2XzBqTW43Y1prZ3htc1dnMXlfcDlQd2h3bWdseVZfZW15NzVOeEloZTBVaGhqUTBPY1VEX29taC1iVDduUFgtalNWVVF6Z2t6UQ?oc=5"
     }
   ]
 }

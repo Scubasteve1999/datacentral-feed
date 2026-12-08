@@ -1,7 +1,89 @@
 {
   "version": 1,
-  "updated": "2026-12-04T08:11:56Z",
+  "updated": "2026-12-08T02:39:26Z",
   "events": [
+    {
+      "id": "d18be9e3a5fcdcb0",
+      "date": "2026-12-07",
+      "kind": "announcement",
+      "title": "NTT Eyes Partners to Chase 3-Gigawatt Data Center Growth Target",
+      "detail": "",
+      "builders": [
+        "NTT"
+      ],
+      "stateCode": null,
+      "mw": 3000.0,
+      "facilityId": null,
+      "sourceName": "Bloomberg.com",
+      "sourceURL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWMtTjdJd0wxcG52Ri1FMUE4eGhXRktOb19fcHZITUQwbmt5MEI3OG5ueURtVmxhc3JyUGdzakloS2lULS02aU4tQS1XS2JSZG1LcHBZUDEtYkVmZTBNT2NuMHRjQTRQOU10dWU5a3ZFWkMwZmI4SnIyMk1FdVl6eGJ3T09NX2NTbjZRQ1NDRXhMbXBkRDZFWVNoQVhFb2ZFMEtsVGw4WTM0MS1xc2dsOXRoQWk?oc=5"
+    },
+    {
+      "id": "5706c20009535352",
+      "date": "2026-12-07",
+      "kind": "announcement",
+      "title": "Cypherpunk acquires 15MW Tennessee data center for Zcash mining",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TN",
+      "mw": 15.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/cypherpunk-acquires-15mw-tennessee-data-center-for-zcash-mining/"
+    },
+    {
+      "id": "2a005453356665ec",
+      "date": "2026-12-07",
+      "kind": "announcement",
+      "title": "Google considering placement of data center in Delaware County",
+      "detail": "",
+      "builders": [
+        "Google"
+      ],
+      "stateCode": "DE",
+      "mw": null,
+      "facilityId": null,
+      "sourceName": "The Star Press",
+      "sourceURL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMk8yemloQlpVbzl6cHBXRFRtbjVBeElqaVhNT2F2UmtZSU44aGZ6MTJ3WHV3eTVwa21CUEhvVGZDT2RfTDFFN2dvVFhBTml0T0pjajVJVGdZbzhIMHhyM3BSdnZGMzJGTTRQS3lsUVRsNFJvSmNhS1hvMmxaUGJCSkNfcmJld0diLUJIdHNvc0RuS1RscmtFUGlJbUV6SnBiVjRxUG9MY0p1Uk1yTUV2TkRBVUQ0Q2hKT3JJZUtabWktQU12cHc?oc=5"
+    },
+    {
+      "id": "981e543672195289",
+      "date": "2026-12-07",
+      "kind": "announcement",
+      "title": "Oxbridge Re targets 30MW of US data center power capacity in 2027",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 30.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/oxbridge-re-targets-30mw-of-us-data-center-power-capacity-in-2027/"
+    },
+    {
+      "id": "24186f7a9255d333",
+      "date": "2026-12-06",
+      "kind": "announcement",
+      "title": "Colossus 2: 1,246 MW, Largest AI Data Center (Fact Check)",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 1246.0,
+      "facilityId": null,
+      "sourceName": "explainx.ai",
+      "sourceURL": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd2dyb1czNlZNUG5iQTlBTlVNTjRGRGRWUmJ1aUduVTVkVnNhUDhoS0NDcjUwNFFtTXR4azVMOGkwQWc3VFNsX1hKaGRfMjVoVGdSaFF5OFVDMG1xa3h5ZDFLSjc0eFl4RnQ0SHE4dERQREdDa1RnVmRsVlA4UkN3Nl9GSk90S084d0ZvTjR0T3J6RU90UlZqTUpxOXhOZW1NXzhEV2NvVDBhN1FJSzlybzR1NDlLMlR0cXhVbkZB?oc=5"
+    },
+    {
+      "id": "b71d457068af0401",
+      "date": "2026-12-04",
+      "kind": "announcement",
+      "title": "Ryan, Cologix win Eagan approval for 10-megawatt data center",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 10.0,
+      "facilityId": null,
+      "sourceName": "Finance & Commerce",
+      "sourceURL": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc080Q3VSelQtdUduX0RJWWZrZV9Bb0dnb1dIbXdGbmNKclNtaDRYa3NqenRTaWpzYzdqVkNEMVVWR1c2ZGtfWDBPZUNNTVRubWV0VHdadU5jcUd0ajZfVkF2aUV0UGJlVE9PbTN4V3RzLW5xRXptUEFTcVd4dWswS1lfZw?oc=5"
+    },
     {
       "id": "2f1176e283101cbc",
       "date": "2026-12-03",
@@ -1586,90 +1668,6 @@
       "facilityId": null,
       "sourceName": "SDxCentral",
       "sourceURL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHhlUUlEUGZlQWt3Qi1iRFVyb1ZKZU11blJ4SHFkcUhMNGxwaXZiTUgwY1pBNTBnYU52NDgtNzVHa2JZbC1tNXFpMGNTa0stS01MSTlYU19CSlk0TEhlUklxUE1oXzZtSmppanVZZjdTT3RCem96aUZXb01sbms2S1ZRMm5jeHRXNERUZ2NJZXloZVZPLVBBRkJWWGtQVzljTVozMnA4ak00UG9wQzBpRUliVDdvTnUwQV9CNXBqX0NCX2kwdjFaYkdoUnQ5QQ?oc=5"
-    },
-    {
-      "id": "7478de4f13223c24",
-      "date": "2026-09-28",
-      "kind": "announcement",
-      "title": "See how data centers are changing the American landscape",
-      "detail": "",
-      "builders": [],
-      "stateCode": "WA",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "The Washington Post",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd21GM0FMOHRCREgyYVVpRDV3cWlkRmZ4Vkd6YlEzUG1kOWZjRWxEWk51QldNbUd5dXNWLTFpQ3VlUFNGR0cxWVBOZmFlM0hkQjMtS05QUUt3U29zeWVVZXVPN0hIYUZYbUxaTm5sQnB3M0FtWElmcnJRQ19JRndSNXcwVWRORG9KYnlrNHdXZXBNanVJbU5JS1VsbFY4Rm1PbFFBMjJ5VWFqTWhrWjItTU91LVA2aF81OVJFOWhJTGRqdw?oc=5"
-    },
-    {
-      "id": "f072cdadd60f46ec",
-      "date": "2026-09-28",
-      "kind": "policy",
-      "title": "New Mexico Dem governor nominee Haaland announces data center moratorium executive order if elected",
-      "detail": "",
-      "builders": [],
-      "stateCode": "NM",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "ictnews.org",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbTljRUIwTUxVQUVzeldXdjJYZ0RaY0s0M2Y4WGJmYmhNLUZMc2lLUW51RFN0YmJyZGtHMkRRLXYxb0ZqeEZIUnBwX3lkZG9jaC1leUNvWTRjUXV0VDZhQjlXcjdFVnFuRXRaeWdKOTl4UWNfVXdWVUNjSmJxUFlGSGlXZmN5Ymh5MEFHa3JMMFRjaERRZXpoTnlMU3I4WUlSZlhSZmY3UVpiVGF5MlMyRlFFQ0d5X3lLN0RpZUFuY2hiZzg?oc=5"
-    },
-    {
-      "id": "8b5e8a6dfa35635b",
-      "date": "2026-09-27",
-      "kind": "announcement",
-      "title": "Lambda Plans New Data Center at Oklahoma’s MidAmerica Industrial Park",
-      "detail": "",
-      "builders": [
-        "Lambda"
-      ],
-      "stateCode": "OK",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Unite.AI",
-      "sourceURL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX09wQXJYeHRkazNJcmhMbU9MTlZ0dmNpUm1SZGNWQ1ViZmx2b29SZENOUS1pT3BYYW5lSlJKUXBUOHB1X1NyR0tWaFI4c042N2VJUnhSYm9kYVNlM3lDbndwUnlOT21jUnRRU2YycEtoNmQzX21uU1Nwa1UtY1MtYmQ5QXpLOHc0U2tEX1JCTHFZc3ds?oc=5"
-    },
-    {
-      "id": "2f352bbff1411bef",
-      "date": "2026-09-24",
-      "kind": "announcement",
-      "title": "Oracle sends force majeure notice on its New Mexico Stargate data center",
-      "detail": "",
-      "builders": [
-        "Oracle"
-      ],
-      "stateCode": "NM",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "techcrunch.com",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU29zNVFCb2lhekZiajVsRE42ZnQ5ZG1EVlBIMFFKamd1VVUwMlQ0N0FJOVpRYW5YejNDT2JCS0ZGQVNHOG16Y1VtZzZwaHh6WUg5MXctcVVKQ1lOVUgwTU9OUC1NWUFRT3J0M01maFh3WFJlVzlhX2ZqemZCMG9hNDUzRWlpVWFSdkVHV1FzeHM5eElJUnlsT1NQR2Q5YWtpWUZEblY0MnNnNGM?oc=5"
-    },
-    {
-      "id": "25977b6d40cfa353",
-      "date": "2026-09-24",
-      "kind": "announcement",
-      "title": "Oracle issues force majeure notice to Blue Owl following series of setbacks at Project Jupiter data center campus – report",
-      "detail": "",
-      "builders": [
-        "Oracle"
-      ],
-      "stateCode": "NM",
-      "mw": 2500.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/oracle-issues-force-majeure-notice-to-blue-owl-following-series-of-setbacks-at-project-jupiter-data-center-campus-report/"
-    },
-    {
-      "id": "5427c5a11429cfa1",
-      "date": "2026-09-23",
-      "kind": "policy",
-      "title": "NJ Fines Data Center $1M Over 123 MW of Unpermitted Generation",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 123.0,
-      "facilityId": null,
-      "sourceName": "Engineering News-Record",
-      "sourceURL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYm90UDRMNDgtaG5WbVpJYzBUWUxwSHNMQ2ppdHlqNS1lYWFuRUNtb1RvZWx4YkJMSW1LbWU3VXNKS0xvMHVBRDFCWm1QdjdrZXhaOTUyNXdZbXRKNDRzSWdBWGhfcDNIQWxPYUlpdkRkd1NHMmd5YV80NHZjQURtSzJiTGRQazVRbmdldUFRc2VaRVlQa1AwMzZkSUU?oc=5"
     }
   ]
 }

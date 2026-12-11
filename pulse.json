@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "updated": "2026-12-08T02:39:26Z",
+  "updated": "2026-12-11T06:14:00Z",
   "events": [
+    {
+      "id": "3dea963468df99ce",
+      "date": "2026-12-11",
+      "kind": "grid",
+      "title": "Rowan pauses 300 MW Texas data center as ERCOT audit delays hookup",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TX",
+      "mw": 300.0,
+      "facilityId": null,
+      "sourceName": "MLQ.ai",
+      "sourceURL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnl1NEZyZUxCZmUtdTZoaEd1NE5kVl9SbFhVbm1TR0o0OUlEOEhJZURqQ2Njd25tWmRmUnlsdnV2SXpKTjRPcFdQZzFERHhIZE04SmNwN2xMMW1rVjNyZ2lEbmdKTUxCMkh4NHdpVWpaclRqRDdNNm5CQVpBaXh3azVlcWhtd1FBRTBhWXk3ZDdBQzlscG9tWjc1UWdzLUI5WGRsajRTenBZNmdkbHRRV29CYmw1RjlHNkRaZF9MTQ?oc=5"
+    },
+    {
+      "id": "3468927f6ec4109e",
+      "date": "2026-12-11",
+      "kind": "grid",
+      "title": "Texas Delays Grid Connections for 18 AI Data Center Projects, 11GW Power Bottleneck Becomes Reality",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TX",
+      "mw": 11000.0,
+      "facilityId": null,
+      "sourceName": "BigGo Finance",
+      "sourceURL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EblRtVlcxWE1MMjVOTDhhWFl0YWRfbGNUUHFSaE5sWmg0WUwxQ1dBNGwtcU85MlhJR2VvYUZsVFYzOG1ENGlCakNtcFdTVVhxSDRCNDFiUHlqMGRXYlhzNWZ1SDBuTlgwLTUyWnVGN29Gc3o5VHc?oc=5"
+    },
+    {
+      "id": "479b7e20152ea169",
+      "date": "2026-12-10",
+      "kind": "announcement",
+      "title": "CoreWeave Plans 192.5-Megawatt AI Data Center Campus in Florida",
+      "detail": "",
+      "builders": [
+        "CoreWeave"
+      ],
+      "stateCode": "FL",
+      "mw": 192.5,
+      "facilityId": null,
+      "sourceName": "marketscreener.com",
+      "sourceURL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUZSVWZ4SV82SUZqa1Q5LVhsUFZJQ0xJR3h3cG5IRUVrLWY0Uk1JT1ctczA1OU9EMkJYMWE2QUlRdE1SblpvZ1JLc2RTSUdjVlNweG55RDdzaHNyUDJheFcwWW1aQjNUQWd2ZnJtcUhweGhkb0s4QXYwWjVpM0p0VXdtMDNWZ0J2ekJyeFhIT204UE5ReDhGSHlaOFo5R0c0d1Z3SS1iUHVkTFg3d1VtdWNyVTY3UzA?oc=5"
+    },
+    {
+      "id": "6a58979e97ff82f9",
+      "date": "2026-12-10",
+      "kind": "announcement",
+      "title": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition — residents b",
+      "detail": "",
+      "builders": [],
+      "stateCode": "AZ",
+      "mw": 6000.0,
+      "facilityId": null,
+      "sourceName": "Tom's Hardware",
+      "sourceURL": "https://news.google.com/rss/articles/CBMioANBVV95cUxOREhOUUdOYjVsSjlSVURRbVBMU1FWZk5ROTJpX0ItN1hLa0pfQ21zdnNSc19HLUFFS3hvTmpWN3Ytb0xqeDRrbkJwR1NPYlZwNHhraXpKbW1tcWdvaWRCTGRSb0ljT1Zad0hfckhtVDROZmVYcXBYQ3pNa2lIZUxuYlp2QVZYMFhEOFlnZ2FhTjhLVjYyUi0xWVcxYVJLcWppTkU3MEI2bEtSTUh4bWZkcnlCZ21RUTJJcG1YVlZmR2RNMHQybjQwWkVnckZyTkxBUG1Dd29LODBSZ2R1UGt3M29vd1N6elJ2azZ4S1l3Q2RLTXFSNktHa2d2QTRhdG5JUElQeGZUSjJlQTk5TlNXWkk2N2VfQlRpUWhZZTR0VzBLVloydXd5ZFFMdUlZQXl6VUFUeGxhY1BZaFVmc3ZPM2wxTnZiN05BZWE0YW9YYnROUUlBWlBNUGZZcU9LMTRhOVpWWFF1alBSejN2RW9tNllaX3BndjhNWE84S19FY0liWHJPdzc1YlVmbGZSMGVTZlpVZy1DYXZDT2dmMnJnRA?oc=5"
+    },
+    {
+      "id": "40f16517cea5ab83",
+      "date": "2026-12-10",
+      "kind": "policy",
+      "title": "A 24-gigawatt-hour battery, more than seven times the one at a Memphis data center, would sit beside a planned 6-gigawatt computing campus o",
+      "detail": "",
+      "builders": [],
+      "stateCode": "AZ",
+      "mw": 24000.0,
+      "facilityId": null,
+      "sourceName": "Autonocion.com",
+      "sourceURL": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnNLQUQ4MmE4UDFMMUdyaUNBSnpRNDJJZTRpZ1dNT1c2cEpoTUdXTktmN21POFlteHBtd0dGelZVVmIyMDhqVW1uZFgxLTlkYWhQeU5zYVNldzZMUFNtSnVFVGl4ZC16WWstMHFEb3F1d2UzY3ZiNURKbWJqWUVTamFCTXAyMzMxWXc?oc=5"
+    },
+    {
+      "id": "b5189ec42d1b978a",
+      "date": "2026-12-10",
+      "kind": "announcement",
+      "title": "GoMining pays $7m for 17MW Texas data center",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TX",
+      "mw": 17.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/gomining-pays-7m-for-17mw-texas-data-center/"
+    },
     {
       "id": "d18be9e3a5fcdcb0",
       "date": "2026-12-07",
@@ -1586,88 +1666,6 @@
       "facilityId": null,
       "sourceName": "finance.biggo.com",
       "sourceURL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HOFg5bnZyaVpuV00tanJYTjRQNkhaeG02NTB0b3A5blhGbVFwSERRa3h0dnFBMUVxTmVRWU1IU29wT2NWelF0QUFEVlJKckJZQUFkNGZvYTFheHEyMUhTSWxLeVA5M1lFaXBSaVAtc3ROWDNQUmc?oc=5"
-    },
-    {
-      "id": "7f8379b2fea8f322",
-      "date": "2026-10-01",
-      "kind": "announcement",
-      "title": "Nebius signs 50MW lease with AIB Data Centers",
-      "detail": "",
-      "builders": [
-        "Nebius"
-      ],
-      "stateCode": null,
-      "mw": 50.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/nebius-signs-50mw-lease-with-aib-data-centers/"
-    },
-    {
-      "id": "d194a5351a840b37",
-      "date": "2026-10-01",
-      "kind": "announcement",
-      "title": "9.4GW SMR-powered data center campus proposed in Utah",
-      "detail": "",
-      "builders": [],
-      "stateCode": "UT",
-      "mw": 9400.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/94gw-smr-powered-data-center-campus-proposed-in-utah/"
-    },
-    {
-      "id": "12fe0cbec1bf39d2",
-      "date": "2026-10-01",
-      "kind": "announcement",
-      "title": "Alabama senators back data center bill to curb energy costs, but vote falls short",
-      "detail": "",
-      "builders": [],
-      "stateCode": "AL",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Alabama Daily News",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1RMRG1XYi1HY1dOdEdGMUdtdlI0M2UwYnNTLWVtelgyaDB4RC1UYVJ6MEJ1NFNGdnF6QjVBZm9oSXNhTG8tMTBac1JDOVplWHQtVVdtR0ZEMDNqMEN5S1JwZFdIMXRuQVJGRnBFYXZfNUdvMHp1QkR5QUFmTUxCbEZ1ZkhHT1VoYlAta1RsMFBaY2dvMG03S3YwSjVRT0xMdTN6S0VKaFQ?oc=5"
-    },
-    {
-      "id": "45de5fbfd93df577",
-      "date": "2026-10-01",
-      "kind": "announcement",
-      "title": "Ricketts weighs in as data center ratepayer bill falls short",
-      "detail": "",
-      "builders": [],
-      "stateCode": "NE",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Central News Channel Nebraska",
-      "sourceURL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnpnWUxUeUJVc3JjNnM4ZWt3QXJmS05Zb1R0R2cxRS1YVVhjYm5ua1ZXSWxRWjJsMW40RTRyU1NTeS13YTRMTUtYQ2xSXzZFcXQ4ek5tRHlieUYzbGx2Q0xRekc1c1NKSlQ0d0RHVkVEUVlVclRKbGtRNmhQQmtvYlVNZVJSbkFLdXl1V3ZoYWpIRDA2LVZ3a2ZMLWUwYmViQmhOdDJYSE56aWVWcWRqRHlEOU1VdEE?oc=5"
-    },
-    {
-      "id": "f0b3d57efcdd0111",
-      "date": "2026-09-29",
-      "kind": "grid",
-      "title": "The 200 GW Moment: Reinventing the Grid for the AI Economy",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 200000.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterknowledge.com/energy-power-supply/the-200-gw-moment-reinventing-the-grid-for-the-ai-economy"
-    },
-    {
-      "id": "a440082b1da22bfa",
-      "date": "2026-09-28",
-      "kind": "announcement",
-      "title": "OpenAI seeks technician to lead network buildout for unidentified 'partner' campus at Stargate Abilene",
-      "detail": "",
-      "builders": [
-        "OpenAI"
-      ],
-      "stateCode": null,
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "SDxCentral",
-      "sourceURL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHhlUUlEUGZlQWt3Qi1iRFVyb1ZKZU11blJ4SHFkcUhMNGxwaXZiTUgwY1pBNTBnYU52NDgtNzVHa2JZbC1tNXFpMGNTa0stS01MSTlYU19CSlk0TEhlUklxUE1oXzZtSmppanVZZjdTT3RCem96aUZXb01sbms2S1ZRMm5jeHRXNERUZ2NJZXloZVZPLVBBRkJWWGtQVzljTVozMnA4ak00UG9wQzBpRUliVDdvTnUwQV9CNXBqX0NCX2kwdjFaYkdoUnQ5QQ?oc=5"
     }
   ]
 }

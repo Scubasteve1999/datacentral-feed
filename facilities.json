@@ -17,7 +17,10 @@
       "latitude": 32.4487,
       "longitude": -99.7331,
       "facilityType": "hyperscale",
-      "gridOperator": "ERCOT"
+      "gridOperator": "ERCOT",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://openai.com/index/five-new-stargate-sites/",
+      "lifecycleAsOf": "2025-09-23"
     },
     {
       "id": 1002,
@@ -33,7 +36,10 @@
       "latitude": 32.7234,
       "longitude": -99.2973,
       "facilityType": "hyperscale",
-      "gridOperator": "ERCOT"
+      "gridOperator": "ERCOT",
+      "lifecycleStatus": "announced",
+      "lifecycleSource": "https://openai.com/index/five-new-stargate-sites/",
+      "lifecycleAsOf": "2025-09-23"
     },
     {
       "id": 1003,
@@ -49,7 +55,10 @@
       "latitude": 30.8532,
       "longitude": -96.9761,
       "facilityType": "hyperscale",
-      "gridOperator": "ERCOT"
+      "gridOperator": "ERCOT",
+      "lifecycleStatus": "announced",
+      "lifecycleSource": "https://openai.com/index/five-new-stargate-sites/",
+      "lifecycleAsOf": "2025-09-23"
     },
     {
       "id": 1004,
@@ -65,7 +74,10 @@
       "latitude": 31.8723,
       "longitude": -106.6878,
       "facilityType": "hyperscale",
-      "gridOperator": "WECC"
+      "gridOperator": "WECC",
+      "lifecycleStatus": "announced",
+      "lifecycleSource": "https://openai.com/index/five-new-stargate-sites/",
+      "lifecycleAsOf": "2025-09-23"
     },
     {
       "id": 1005,
@@ -81,7 +93,10 @@
       "latitude": 43.3872,
       "longitude": -87.8756,
       "facilityType": "hyperscale",
-      "gridOperator": "MISO"
+      "gridOperator": "MISO",
+      "lifecycleStatus": "announced",
+      "lifecycleSource": "https://openai.com/index/five-new-stargate-sites/",
+      "lifecycleAsOf": "2025-10-22"
     },
     {
       "id": 1006,
@@ -97,7 +112,10 @@
       "latitude": 41.1651,
       "longitude": -80.8576,
       "facilityType": "hyperscale",
-      "gridOperator": "PJM"
+      "gridOperator": "PJM",
+      "lifecycleStatus": "underConstruction",
+      "lifecycleSource": "https://openai.com/index/five-new-stargate-sites/",
+      "lifecycleAsOf": "2025-09-23"
     },
     {
       "id": 1007,
@@ -116,7 +134,10 @@
       "gpuType": "NVIDIA H100",
       "gpuCount": 100000,
       "coolingType": "Liquid Direct-to-Chip",
-      "gridOperator": "TVA"
+      "gridOperator": "TVA",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://x.ai/news/grok-3",
+      "lifecycleAsOf": "2025-02-19"
     },
     {
       "id": 1008,
@@ -199,7 +220,10 @@
       "latitude": 34.8062,
       "longitude": -106.7334,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.atmeta.com/asset/los-lunas/",
+      "lifecycleAsOf": "2026-12-15"
     },
     {
       "id": 1013,
@@ -247,7 +271,10 @@
       "latitude": 40.3141,
       "longitude": -112.0069,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.atmeta.com/asset/eagle-mountain-data-center-sheet/",
+      "lifecycleAsOf": "2026-12-15"
     },
     {
       "id": 1016,
@@ -311,7 +338,10 @@
       "latitude": 41.2619,
       "longitude": -95.8608,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.google/locations/iowa/",
+      "lifecycleAsOf": "2026-12-15"
     },
     {
       "id": 1020,
@@ -327,7 +357,10 @@
       "latitude": 45.5946,
       "longitude": -121.1787,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.google/locations/oregon/",
+      "lifecycleAsOf": "2026-12-15"
     },
     {
       "id": 1021,
@@ -343,7 +376,10 @@
       "latitude": 35.914,
       "longitude": -81.5389,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.google/locations/north-carolina/",
+      "lifecycleAsOf": "2026-12-15"
     },
     {
       "id": 1022,
@@ -359,7 +395,10 @@
       "latitude": 36.3084,
       "longitude": -95.3169,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.google/locations/oklahoma/",
+      "lifecycleAsOf": "2026-12-15"
     },
     {
       "id": 1023,
@@ -391,7 +430,10 @@
       "latitude": 32.981,
       "longitude": -80.0326,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.google/locations/south-carolina/",
+      "lifecycleAsOf": "2026-12-15"
     },
     {
       "id": 1025,

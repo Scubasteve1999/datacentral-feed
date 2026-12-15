@@ -223,7 +223,7 @@
       "gridOperator": "varies",
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://datacenters.atmeta.com/asset/los-lunas/",
-      "lifecycleAsOf": "2026-12-15"
+      "lifecycleAsOf": "2026-12-14"
     },
     {
       "id": 1013,
@@ -274,7 +274,7 @@
       "gridOperator": "varies",
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://datacenters.atmeta.com/asset/eagle-mountain-data-center-sheet/",
-      "lifecycleAsOf": "2026-12-15"
+      "lifecycleAsOf": "2026-12-14"
     },
     {
       "id": 1016,
@@ -341,7 +341,7 @@
       "gridOperator": "varies",
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://datacenters.google/locations/iowa/",
-      "lifecycleAsOf": "2026-12-15"
+      "lifecycleAsOf": "2026-12-14"
     },
     {
       "id": 1020,
@@ -360,7 +360,7 @@
       "gridOperator": "varies",
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://datacenters.google/locations/oregon/",
-      "lifecycleAsOf": "2026-12-15"
+      "lifecycleAsOf": "2026-12-14"
     },
     {
       "id": 1021,
@@ -379,7 +379,7 @@
       "gridOperator": "varies",
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://datacenters.google/locations/north-carolina/",
-      "lifecycleAsOf": "2026-12-15"
+      "lifecycleAsOf": "2026-12-14"
     },
     {
       "id": 1022,
@@ -398,7 +398,7 @@
       "gridOperator": "varies",
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://datacenters.google/locations/oklahoma/",
-      "lifecycleAsOf": "2026-12-15"
+      "lifecycleAsOf": "2026-12-14"
     },
     {
       "id": 1023,
@@ -433,7 +433,7 @@
       "gridOperator": "varies",
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://datacenters.google/locations/south-carolina/",
-      "lifecycleAsOf": "2026-12-15"
+      "lifecycleAsOf": "2026-12-14"
     },
     {
       "id": 1025,

@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "updated": "2026-12-11T06:14:00Z",
+  "updated": "2026-12-15T10:21:59Z",
   "events": [
+    {
+      "id": "cde235bbeee310da",
+      "date": "2026-12-15",
+      "kind": "grid",
+      "title": "Data centers lease 12 GW of power a year as the grid adds just 4 GW, DigitalBridge CEO warns",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 12000.0,
+      "facilityId": null,
+      "sourceName": "Yahoo Finance",
+      "sourceURL": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclF0LUVhdTZCUFN0T2tCQ19oa1NBWFRtYlFRenZ3cG9qZFJadFBtdTFreThZV3c0empicldsNERBbUQtTnZNYWIzUnJTOTFLeHBVMHBaZlNKeF9XbkJuVU1IWGpnY0pJeXlJUG9EOWZuZG5XNjQtcGVPUGFaSHg3c3lfdkREVW96?oc=5"
+    },
+    {
+      "id": "129d7893be0e962a",
+      "date": "2026-12-14",
+      "kind": "grid",
+      "title": "Texas approves Amazon's 1,200 MW data center at Comanche Peak nuclear plant",
+      "detail": "",
+      "builders": [
+        "Amazon"
+      ],
+      "stateCode": "TX",
+      "mw": 1200.0,
+      "facilityId": null,
+      "sourceName": "MLQ.ai",
+      "sourceURL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1lRZnYtX1U2S19oS1BtN25MTzRCZGJGeEl3WHljTVZBSkM4Ym9YVFhqTUlIMUpYSTIwLTRHbTFldy1sczVGcDhKSDVEVXRfa3ltX1BFd253Q2JkdUJhV0FVT0ZWc0JIclc2RlBWcUszU2tjTGJOTzMzWDRjN2JpTktPSDBuQlhBemt0aTg4aUNmRzNkWU54MUdn?oc=5"
+    },
+    {
+      "id": "6d4a8e947dd0f13c",
+      "date": "2026-12-14",
+      "kind": "grid",
+      "title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+      "detail": "",
+      "builders": [
+        "AWS"
+      ],
+      "stateCode": "TX",
+      "mw": 1200.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/"
+    },
+    {
+      "id": "bf9c47accf8bf930",
+      "date": "2026-12-14",
+      "kind": "milestone",
+      "title": "Oracle Says OpenAI’s Texas Stargate Campus Is Complete",
+      "detail": "",
+      "builders": [
+        "OpenAI",
+        "Oracle"
+      ],
+      "stateCode": "TX",
+      "mw": null,
+      "facilityId": null,
+      "sourceName": "The Defiant",
+      "sourceURL": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcUlNSkhnY3Q2emtZMnFXSGtpdVlLdjNFal9zYkNrZG5XSmx2TmIwSVZKbGFZUGdGSUM1dnp4QTJ4VlZQV1ZBbzdRMmxLWkI5ZVZsaFhUNG0yNERHZDZfWkR1YlpEbVNCTnNia3R5UVZlUjVjQ3Z3OFREYmowUkE5bUUtNlVmR2xERkpNMTF6SzJMdW9yZU1HZlRoR3pIMUNCM2c?oc=5"
+    },
+    {
+      "id": "55d3aaf7cad4b24f",
+      "date": "2026-12-14",
+      "kind": "announcement",
+      "title": "OpenAI plans Texas data centers on land owned by billionaire fracking family, Semafor reports",
+      "detail": "",
+      "builders": [
+        "OpenAI"
+      ],
+      "stateCode": "TX",
+      "mw": null,
+      "facilityId": null,
+      "sourceName": "Crypto Briefing",
+      "sourceURL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ1VsZklNSDJNNGtDZUNibHhLUUE3dU8xOHA4WDNVbTM3RndDM29xREJTYmJCdnd0Zmp1Qld1QWdaY1JKMGhPNEdpRnZSUlFJZHpKWUFHV0lHUWtlQm1FckpIRFUzN0FtTjhZZDRxbm9Db3I4Zl9xamxtd3BGYjg?oc=5"
+    },
+    {
+      "id": "cf94e6afb6e7b6ee",
+      "date": "2026-12-11",
+      "kind": "policy",
+      "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection — operator complains of unfair ERCOT",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TX",
+      "mw": 400.0,
+      "facilityId": null,
+      "sourceName": "Yahoo Finance",
+      "sourceURL": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTklPdUlWZnhfYWEtQVZQZnBuQTF2S0hmMzFjYUR2YldZdlE1TE43SlQzNFNWbnZvRTJxQXY5c3M3VEZTazV0QUtYYkJ4eXJDYXhsOTk0NTRSa3Y2ek1uSUF3N1k0RGljQjNzcnlnUng1bEhtdFQ4cHB1bU5XdGxQUTRzUWtWYWVVLTFuR3RFaTZPUVha?oc=5",
+      "policy": {
+        "status": "stalled"
+      }
+    },
     {
       "id": "3dea963468df99ce",
       "date": "2026-12-11",
@@ -1583,89 +1673,6 @@
       "facilityId": null,
       "sourceName": "upi",
       "sourceURL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbHFaeTVWOFlxR3ZaUVFFVGxtVHI3dEpYTk9VSzlCdy1BY0t5SE9vRWhCZVRxSHpGd0JkZk1uSUpvazBmSlpucmJldHN4TkR0MTNocVlCdEs2MnkxT1o5NnlRek5SR2lZY0p5ZWNlejhGaHNwWDNJSlg3S0xQQ0tld2JObnFRUHh5YkdPQ0xLUVdSUS1Rb0d0WXFXamQ4SVpzNXBISWhxZ9IBrAFBVV95cUxONkVCVTJZb1ZaMUJJczA2SC1Vb045ZFVuQjdjRXlHVDNIMnBqTzYybkJWVTZQaTJ0RWRYQlJPMWd5eEhpa0NfS2dhazdVcEpfZUwtWlFFMjIyckFOUW5SNzNVOGV0MWVOa3NjNUN2U1YzS1V5TDhQQWJhRG5iTktWa3MtTHNEX2kyWXFuVmJzM2tjMkpSUW1UZ01iRDcyNWpvMjB2ZW1tWEFqdXJH?oc=5"
-    },
-    {
-      "id": "d469b119b3cd670d",
-      "date": "2026-10-05",
-      "kind": "milestone",
-      "title": "Applied Digital adds 75MW of capacity at Ellendale data center campus in North Dakota",
-      "detail": "",
-      "builders": [],
-      "stateCode": "ND",
-      "mw": 75.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/applied-digital-adds-75mw-of-capacity-at-ellendale-data-center-campus-in-north-dakota/"
-    },
-    {
-      "id": "95a0c4fc166479b1",
-      "date": "2026-10-05",
-      "kind": "announcement",
-      "title": "TeraWulf doubles Kentucky data center power deal to a full gigawatt",
-      "detail": "",
-      "builders": [],
-      "stateCode": "KY",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Startup Fortune",
-      "sourceURL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnVtdnJaM2VlR2t0emZ4aEdOcUUtZ0xjWU8tS3JMOGNyYUxxUmJEbldQUy1pV1J2MTZXOWRYSzF5aFV6VXYzOW5oeFVJc0I2ek1tY3p2OWREVTJSanl0VVV5MDZRcGFvNEkxSEpXeW1Wb1lTbDNBUWN1akFBSFJPb3VucDBlVnhrX1F5QUZmdVZxZ1dpeklsZXdJaw?oc=5"
-    },
-    {
-      "id": "d12d06d3332ba42f",
-      "date": "2026-10-05",
-      "kind": "announcement",
-      "title": "Colorado data center fight heads to Brighton next as opposition grows",
-      "detail": "",
-      "builders": [],
-      "stateCode": "CO",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "The Colorado Sun",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeW1FMW9ZNTlCQ1V1bXhnTGRhbHFRTTYtenVhYV9rSkZKb1cwUm83OVFoSXA3bjNqNExHZXlKSEFnbVJmeklEZW1ORmxQazBTUm1qM2VhazdydFlTaURBS2daSEMtNHBSRVRPeGR0aDNmdUhQQnFGaDNPU2xzY2daTTljUngyTkZuLWFN?oc=5"
-    },
-    {
-      "id": "2fab8905e72f7c48",
-      "date": "2026-10-02",
-      "kind": "policy",
-      "title": "Michigan regulators OK DTE contracts for Google data center",
-      "detail": "",
-      "builders": [
-        "Google"
-      ],
-      "stateCode": "MI",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Michigan Advance",
-      "sourceURL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYW5ySW1BOWp0MDFZVXF6bF9rMGRDOHJaYU9PQkI0bnlONFgzdmVacWFqMUszSHJJT21zeVl5QVFZdEdlRlBDa0RNMGpkVWM5V0dJUXZTTFA1VVpuLTFxajBoXy1uZDViMF9FS1BhWWN0cG5idVV3blV4LWNReGhTcVZzTDFmTjEtXzZoZjVvWGtfT1pqZ3VzNkFiZl9jM09O?oc=5",
-      "policy": {
-        "status": "approved"
-      }
-    },
-    {
-      "id": "b3e8ae6bc07c377f",
-      "date": "2026-10-02",
-      "kind": "announcement",
-      "title": "Why Enerflex (TSX:EFX) Is Up 10.3% After Landing a 450-Megawatt Data Center Power Deal",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 450.0,
-      "facilityId": null,
-      "sourceName": "Yahoo Finance",
-      "sourceURL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeE9rZ2xSdzZ1azFTczlYdmlvb1lNcE12T0R3dDdUUm0xcmpFQ0xiQ3ZjSFVIZEEzZFN0eFdvUDhIYWRYZDlob1djWWZHVzBJUEVSMmE3RWZxMEgwN1ZiaHRhdnU2U3NLQldUWjh1ZFpYTTVSWDNMZXNQM0JUUlZTQ25iVE01aHM?oc=5"
-    },
-    {
-      "id": "f6e9d18d012c310f",
-      "date": "2026-10-01",
-      "kind": "announcement",
-      "title": "Valar Atomics pitches 456-reactor, 9.6-gigawatt data center on federal land in Utah",
-      "detail": "",
-      "builders": [],
-      "stateCode": "UT",
-      "mw": 9600.0,
-      "facilityId": null,
-      "sourceName": "finance.biggo.com",
-      "sourceURL": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HOFg5bnZyaVpuV00tanJYTjRQNkhaeG02NTB0b3A5blhGbVFwSERRa3h0dnFBMUVxTmVRWU1IU29wT2NWelF0QUFEVlJKckJZQUFkNGZvYTFheHEyMUhTSWxLeVA5M1lFaXBSaVAtc3ROWDNQUmc?oc=5"
     }
   ]
 }

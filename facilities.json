@@ -759,7 +759,10 @@
       "latitude": 40.7608,
       "longitude": -111.891,
       "facilityType": "hyperscale",
-      "gridOperator": "WECC"
+      "gridOperator": "WECC",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.datacenterdynamics.com/en/news/oracle-trucks-in-gas-to-support-operations-at-utah-and-texas-data-centers-report/",
+      "lifecycleAsOf": "2026-10-13"
     },
     {
       "id": 1043,
@@ -774,7 +777,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 33.5186,
       "longitude": -86.8104,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.dcblox.com/dc-blox-opens-birmingham-data-center/",
+      "lifecycleAsOf": "2019-07-11"
     },
     {
       "id": 1044,
@@ -954,7 +960,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 42.9634,
       "longitude": -85.6681,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.switch.com/switch-grand-rapids-now-open-largest-advanced-data-center-campus-eastern-u-s/",
+      "lifecycleAsOf": "2017-03-09"
     },
     {
       "id": 1056,
@@ -1194,7 +1203,10 @@
       "totalCapacityMw": 60.0,
       "latitude": 40.7128,
       "longitude": -74.006,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.digitalrealty.com/data-centers/americas/new-york/jfk10",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1072,
@@ -1209,7 +1221,10 @@
       "totalCapacityMw": 50.0,
       "latitude": 33.749,
       "longitude": -84.388,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.prnewswire.com/news-releases/qts-announces-official-opening-of-second-mega-data-center-on-atlanta-metro-campus-301158307.html",
+      "lifecycleAsOf": "2020-10-22"
     },
     {
       "id": 1073,
@@ -1239,7 +1254,10 @@
       "totalCapacityMw": 55.0,
       "latitude": 36.1699,
       "longitude": -115.1398,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.switch.com/history/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1075,
@@ -1254,7 +1272,10 @@
       "totalCapacityMw": 40.0,
       "latitude": 39.7392,
       "longitude": -104.9903,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.coresite.com/data-center-locations/denver",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1076,
@@ -1269,7 +1290,10 @@
       "totalCapacityMw": 40.0,
       "latitude": 47.6062,
       "longitude": -122.3321,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://sabeydatacenters.com/locations/seattle-data-center",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1077,
@@ -1284,7 +1308,10 @@
       "totalCapacityMw": 40.0,
       "latitude": 39.9612,
       "longitude": -82.9988,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://cologix.com/data-centers/columbus/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1078,
@@ -1299,7 +1326,10 @@
       "totalCapacityMw": 30.0,
       "latitude": 44.9778,
       "longitude": -93.265,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.datacenterknowledge.com/edge-data-centers/data-center-extends-cloud-s-edge-to-minneapolis",
+      "lifecycleAsOf": "2016-02-17"
     },
     {
       "id": 1079,
@@ -1314,7 +1344,10 @@
       "totalCapacityMw": 40.0,
       "latitude": 29.7604,
       "longitude": -95.3698,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.databank.com/data-centers/houston/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1080,
@@ -1329,7 +1362,10 @@
       "totalCapacityMw": 55.0,
       "latitude": 37.5407,
       "longitude": -77.436,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.datacenterdynamics.com/en/news/qts-files-to-expand-richmond-data-center-campus-in-virginia/",
+      "lifecycleAsOf": "2026-06-12"
     },
     {
       "id": 1081,
@@ -1344,7 +1380,10 @@
       "totalCapacityMw": 35.0,
       "latitude": 35.2271,
       "longitude": -80.8431,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.flexential.com/data-centers/nc/charlotte",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1082,
@@ -1359,7 +1398,10 @@
       "totalCapacityMw": 30.0,
       "latitude": 25.7617,
       "longitude": -80.1918,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/miami-data-centers/mi1",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1083,
@@ -1374,7 +1416,10 @@
       "totalCapacityMw": 30.0,
       "latitude": 42.3601,
       "longitude": -71.0589,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.markleygroup.com/data-center",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1084,
@@ -1389,7 +1434,10 @@
       "totalCapacityMw": 60.0,
       "latitude": 37.3541,
       "longitude": -121.9552,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1085,
@@ -1404,7 +1452,10 @@
       "totalCapacityMw": 60.0,
       "latitude": 41.8781,
       "longitude": -87.6298,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.prnewswire.com/news-releases/qts-leaders-dedicate-chicago-mega-data-center-300299422.html",
+      "lifecycleAsOf": "2016-07-15"
     },
     {
       "id": 1086,
@@ -1419,7 +1470,10 @@
       "totalCapacityMw": 45.0,
       "latitude": 32.7767,
       "longitude": -96.797,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.digitalrealty.com/data-centers/americas/dallas",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1087,
@@ -1434,7 +1488,10 @@
       "totalCapacityMw": 35.0,
       "latitude": 30.2672,
       "longitude": -97.7431,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.cyrusone.com/data-centers/north-america/austin-texas",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1091,

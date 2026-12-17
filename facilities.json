@@ -827,7 +827,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 21.3069,
       "longitude": -157.8583,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.hawaiiantel.com/business/network-security/data-center-colocation-services",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1049,
@@ -905,7 +908,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 39.2904,
       "longitude": -76.6122,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.ai.net/carrierhotel/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1055,
@@ -938,7 +944,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 45.7833,
       "longitude": -108.5007,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://vision.net/enterprise-solutions/enterprise-data-center/colocation/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1057,
@@ -968,7 +977,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 46.8772,
       "longitude": -96.7898,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://business.midco.com/services/security/data-centers/fargo-data-center/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1059,
@@ -998,7 +1010,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 43.546,
       "longitude": -96.7313,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://sdncommunications.com/services/data-center",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1061,
@@ -1028,7 +1043,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 38.3498,
       "longitude": -81.6326,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.citynet.net/network-services/data-center-colocation/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1063,
@@ -1043,7 +1061,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 42.8666,
       "longitude": -106.3131,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.mwtn.net/data-centers",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1064,
@@ -1489,7 +1510,10 @@
       "totalCapacityMw": 18.0,
       "latitude": 41.1036,
       "longitude": -80.652,
-      "facilityType": "hyperscale"
+      "facilityType": "hyperscale",
+      "lifecycleStatus": "announced",
+      "lifecycleSource": "https://www.datacenterdynamics.com/en/news/valor-energy-acquires-computing-site-in-youngstown-ohio/",
+      "lifecycleAsOf": "2026-10-19"
     },
     {
       "id": 3002,

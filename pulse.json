@@ -1,7 +1,94 @@
 {
   "version": 1,
-  "updated": "2026-12-15T10:21:59Z",
+  "updated": "2026-12-17T18:06:16Z",
   "events": [
+    {
+      "id": "afdb156a5cc3fc2f",
+      "date": "2026-12-17",
+      "kind": "policy",
+      "title": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
+      "detail": "",
+      "builders": [
+        "Stack"
+      ],
+      "stateCode": "VA",
+      "mw": 144.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+      "policy": {
+        "status": "rejected"
+      }
+    },
+    {
+      "id": "48e2e9fb9675d86e",
+      "date": "2026-12-17",
+      "kind": "announcement",
+      "title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+      "detail": "",
+      "builders": [
+        "Meta"
+      ],
+      "stateCode": "LA",
+      "mw": 5000.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/"
+    },
+    {
+      "id": "e23f85f40d056a34",
+      "date": "2026-12-17",
+      "kind": "milestone",
+      "title": "TeraWulf completes 168MW data center building at New York campus",
+      "detail": "",
+      "builders": [],
+      "stateCode": "NY",
+      "mw": 168.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/"
+    },
+    {
+      "id": "5a3b8cb6cf54c1a1",
+      "date": "2026-12-17",
+      "kind": "announcement",
+      "title": "Plans filed for 45MW data center in Chicago, Illinois",
+      "detail": "",
+      "builders": [],
+      "stateCode": "IL",
+      "mw": 45.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/plans-filed-for-45mw-data-center-in-chicago-illinois/"
+    },
+    {
+      "id": "701db5f813e5a89a",
+      "date": "2026-12-17",
+      "kind": "announcement",
+      "title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 960.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/"
+    },
+    {
+      "id": "938ff768d659e524",
+      "date": "2026-12-15",
+      "kind": "announcement",
+      "title": "Oracle Says Abilene Data Center Done: Server Load Is 832 MW, Under One Gigawatt",
+      "detail": "",
+      "builders": [
+        "Oracle"
+      ],
+      "stateCode": null,
+      "mw": 832.0,
+      "facilityId": null,
+      "sourceName": "Tech Times",
+      "sourceURL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTEN3YlhXc0lsTk93V3RCbnFjUVd6bEpDZGd5WTU4T0kzX2VaeGVBSnBLZUpzbnhyOUJxNlYwR0s2VmlzcWhvNHh4aWw2d1F0WnkzRUZwRlVWcE82dnB3dWtSV0ZWbkNTdkhDYmVxVXAyRnJkc2I4VXhUOE9MT19FZW9KQzgzdncwMXpieV8wQ0RJdk91SjUxQkVtRWhVUTZ5ekE2VHIzQ2RXRGY2OTNuS09pc3NrTC11X0FJYnQxMDlwelUxMG9PSQ?oc=5"
+    },
     {
       "id": "cde235bbeee310da",
       "date": "2026-12-15",
@@ -1591,88 +1678,6 @@
       "facilityId": null,
       "sourceName": "Finimize",
       "sourceURL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVEw0MlpMSUpIb3BXTERra0ZUV0lLQUxrdUJwYk04M2xyUnlRdnRqYWlhQ19WbnlpRlpjOUVaUUREcHdvakhvbDNlS1JTNjhyemNvOWx6eXdISmJuQjI1b2J3bV9nU0RPMkhySUdtcGhSWGxweUpJMWx3VEl5ejJRWnVvcHJ6bWFJclVuZmRaUUM?oc=5"
-    },
-    {
-      "id": "d8bea924b4037aae",
-      "date": "2026-10-08",
-      "kind": "announcement",
-      "title": "Built to power data centers at scale",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 1000.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/whitepapers/built-to-power-data-centers-at-scale/"
-    },
-    {
-      "id": "2f77b86d24c19250",
-      "date": "2026-10-07",
-      "kind": "announcement",
-      "title": "IURC approves AES plan to power Google data center in Morgan County",
-      "detail": "",
-      "builders": [
-        "Google"
-      ],
-      "stateCode": "IN",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Inside INdiana Business",
-      "sourceURL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUxubTNxY0c5UHJuVFE5bHZVZHFlSDF2RHlIVm9Za0l0cDhDU2M2S3cxSVdRck8tR3dRdlNaNzEtLUNmUUdzQXVLamNyUEl5S3ZXVFVDZkZ3ZE1VS0pYQnFIcm5EZURtaENPQmYxdTE4OVhYN1RBcVVpSHVLVmNobDJodGwxamNGeVR2di1VNWRRNVJVTDJPYUd3dkNuVDZiLUU3N2VNRHlBMWdDREJvMUkwX1o?oc=5"
-    },
-    {
-      "id": "dd6b9f3edff82b28",
-      "date": "2026-10-07",
-      "kind": "announcement",
-      "title": "Data Centers Drive 4.4-Gigawatt Pa. Gas Power Buildout",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 4400.0,
-      "facilityId": null,
-      "sourceName": "MyChesCo",
-      "sourceURL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDBfS0hId2VWR2JMc3NMem5vblhUMjdUVjdXNW95WUVDbzg3ZVNjWVNLeUVVdWFkMV9qZ3ZUZkJyU0U5bzBLYkhDRml1cHd5dTlCLThLbUJnd3R5ZkdsbXR6NzFtcTVHVzhqUGRIaHR0c215WlctbnRyLTJnOXRlcEstVlFRRHp2TDctM1hYaHEyS2pFY3hUbTFDQ0xadjZi?oc=5"
-    },
-    {
-      "id": "dad6090a37f74f25",
-      "date": "2026-10-07",
-      "kind": "announcement",
-      "title": "Amazon’s Walla Walla data center plan sparks tension between protesters, local officials",
-      "detail": "",
-      "builders": [
-        "Amazon"
-      ],
-      "stateCode": "WA",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Washington State Standard",
-      "sourceURL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU1IwWnBjTG9oT1lhMU15SWhYYnFqUlRfS3dTY1NPaUtGamxyZ2k5WHlZYzlwdjhGWUtocmZfdDR4OU5iOEt5aUlSWDIwa01rT25uZjRER1gyMmdSejRKTDdULW82eWdmVG93U2FVQUFBanZZU2JfN19QY0xHQm9qeVZZUHZRN0pqS2lZNXVQTXNIV2hSUkVBSThxR2RsMzNGcy1oLXB5d0g1RWpuOTlmYVEtSVRwcmZPdjVjeWJ0aDFtRDFoVmVaQ2FuanF3eU0?oc=5"
-    },
-    {
-      "id": "9acec215304513c5",
-      "date": "2026-10-07",
-      "kind": "policy",
-      "title": "Mendocino County supervisors extend data center moratorium to 2028, with a 3-megawatt exception",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 3.0,
-      "facilityId": null,
-      "sourceName": "The Mendocino Voice",
-      "sourceURL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXRqdi1ZMFFISndVTGdCVElFSHZ5VC1jWGR0czJqVkpDbFBTcGNDMXEzVWNoc0lfd2dlNm5GLTRFLXNMT2s1V2lOa0VxRTJPcFA5WThySVNFR21BYjh2SF9RdFBXa1Rja1J5Q21ULVlIUjVxQ3hLZ1pyQ05DcXA4ejdMV29tTVVRbE5QSU1rOXlZSkJKdW8wTkNIeGZUZFp2a19sVndpNWthTmxaUHJPSk5tbHB6Vy1GY0J5T2xMcE4xNW5Y?oc=5"
-    },
-    {
-      "id": "ab8aa325b458e04f",
-      "date": "2026-10-06",
-      "kind": "announcement",
-      "title": "LG Electronics secures 5-gigawatt-plus AI data center cooling deal",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 5000.0,
-      "facilityId": null,
-      "sourceName": "upi",
-      "sourceURL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbHFaeTVWOFlxR3ZaUVFFVGxtVHI3dEpYTk9VSzlCdy1BY0t5SE9vRWhCZVRxSHpGd0JkZk1uSUpvazBmSlpucmJldHN4TkR0MTNocVlCdEs2MnkxT1o5NnlRek5SR2lZY0p5ZWNlejhGaHNwWDNJSlg3S0xQQ0tld2JObnFRUHh5YkdPQ0xLUVdSUS1Rb0d0WXFXamQ4SVpzNXBISWhxZ9IBrAFBVV95cUxONkVCVTJZb1ZaMUJJczA2SC1Vb045ZFVuQjdjRXlHVDNIMnBqTzYybkJWVTZQaTJ0RWRYQlJPMWd5eEhpa0NfS2dhazdVcEpfZUwtWlFFMjIyckFOUW5SNzNVOGV0MWVOa3NjNUN2U1YzS1V5TDhQQWJhRG5iTktWa3MtTHNEX2kyWXFuVmJzM2tjMkpSUW1UZ01iRDcyNWpvMjB2ZW1tWEFqdXJH?oc=5"
     }
   ]
 }

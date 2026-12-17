@@ -546,7 +546,7 @@
       "latitude": 45.8399,
       "longitude": -119.7006,
       "facilityType": "hyperscale",
-      "gridOperator": "PJM"
+      "gridOperator": "BPA"
     },
     {
       "id": 1030,
@@ -783,18 +783,21 @@
     },
     {
       "id": 1045,
-      "name": "Windstream \u2014 Little Rock",
+      "name": "TierPoint \u2014 Little Rock",
       "city": "Little Rock",
       "stateName": "Arkansas",
       "stateCode": "AR",
       "status": "online",
       "tier": 3,
-      "provider": "Windstream",
-      "description": "Windstream facility in Little Rock, Arkansas.",
+      "provider": "TierPoint",
+      "description": "TierPoint facility in Little Rock, Arkansas.",
       "totalCapacityMw": 25.0,
-      "latitude": 34.7465,
-      "longitude": -92.2896,
-      "facilityType": "traditional"
+      "latitude": 34.756243,
+      "longitude": -92.44465,
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.tierpoint.com/data-centers/arkansas/little-rock/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1046,
@@ -950,21 +953,6 @@
       "lifecycleAsOf": "2026-12-16"
     },
     {
-      "id": 1057,
-      "name": "Granite State Colo \u2014 Manchester",
-      "city": "Manchester",
-      "stateName": "New Hampshire",
-      "stateCode": "NH",
-      "status": "online",
-      "tier": 3,
-      "provider": "Granite State Colo",
-      "description": "Granite State Colo facility in Manchester, New Hampshire.",
-      "totalCapacityMw": 25.0,
-      "latitude": 42.9956,
-      "longitude": -71.4548,
-      "facilityType": "traditional"
-    },
-    {
       "id": 1058,
       "name": "Midco \u2014 Fargo",
       "city": "Fargo",
@@ -983,21 +971,6 @@
       "lifecycleAsOf": "2026-12-16"
     },
     {
-      "id": 1059,
-      "name": "Markley \u2014 Providence",
-      "city": "Providence",
-      "stateName": "Rhode Island",
-      "stateCode": "RI",
-      "status": "online",
-      "tier": 3,
-      "provider": "Markley",
-      "description": "Markley facility in Providence, Rhode Island.",
-      "totalCapacityMw": 25.0,
-      "latitude": 41.824,
-      "longitude": -71.4128,
-      "facilityType": "traditional"
-    },
-    {
       "id": 1060,
       "name": "SDN Communications \u2014 Sioux Falls",
       "city": "Sioux Falls",
@@ -1014,21 +987,6 @@
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://sdncommunications.com/services/data-center",
       "lifecycleAsOf": "2026-12-16"
-    },
-    {
-      "id": 1061,
-      "name": "Vermont Tel \u2014 Burlington",
-      "city": "Burlington",
-      "stateName": "Vermont",
-      "stateCode": "VT",
-      "status": "online",
-      "tier": 3,
-      "provider": "Vermont Tel",
-      "description": "Vermont Tel facility in Burlington, Vermont.",
-      "totalCapacityMw": 25.0,
-      "latitude": 44.4759,
-      "longitude": -73.2121,
-      "facilityType": "traditional"
     },
     {
       "id": 1062,
@@ -1101,48 +1059,21 @@
     },
     {
       "id": 1066,
-      "name": "GTA Telecom \u2014 Hag\u00e5t\u00f1a",
-      "city": "Hag\u00e5t\u00f1a",
+      "name": "GTA GU1 & GU2 \u2014 Piti",
+      "city": "Piti",
       "stateName": "Guam",
       "stateCode": "GU",
       "status": "online",
       "tier": 3,
-      "provider": "GTA Telecom",
-      "description": "GTA Telecom facility in Hag\u00e5t\u00f1a, Guam.",
+      "provider": "GTA",
+      "description": "GTA GU1 & GU2 data centers in Piti, Guam.",
       "totalCapacityMw": 25.0,
-      "latitude": 13.476,
-      "longitude": 144.7489,
-      "facilityType": "traditional"
-    },
-    {
-      "id": 1067,
-      "name": "Viya \u2014 Charlotte Amalie",
-      "city": "Charlotte Amalie",
-      "stateName": "U.S. Virgin Islands",
-      "stateCode": "VI",
-      "status": "online",
-      "tier": 3,
-      "provider": "Viya",
-      "description": "Viya facility in Charlotte Amalie, U.S. Virgin Islands.",
-      "totalCapacityMw": 25.0,
-      "latitude": 18.3419,
-      "longitude": -64.9307,
-      "facilityType": "traditional"
-    },
-    {
-      "id": 1068,
-      "name": "ASTCA \u2014 Pago Pago",
-      "city": "Pago Pago",
-      "stateName": "American Samoa",
-      "stateCode": "AS",
-      "status": "online",
-      "tier": 3,
-      "provider": "ASTCA",
-      "description": "ASTCA facility in Pago Pago, American Samoa.",
-      "totalCapacityMw": 25.0,
-      "latitude": -14.275,
-      "longitude": -170.702,
-      "facilityType": "traditional"
+      "latitude": 13.46366,
+      "longitude": 144.692639,
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.gta.net/data-center",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1069,
@@ -1506,7 +1437,7 @@
       "stateName": "Ohio",
       "stateCode": "OH",
       "status": "building",
-      "provider": "",
+      "provider": "Valor Energy",
       "totalCapacityMw": 18.0,
       "latitude": 41.1036,
       "longitude": -80.652,

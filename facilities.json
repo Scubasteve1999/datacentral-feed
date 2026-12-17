@@ -172,7 +172,10 @@
       "latitude": 41.6442,
       "longitude": -93.4647,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.atmeta.com/2021/12/meta-announces-new-expansion-to-altoona-campus-new-hardhat-in-hand-graduates/",
+      "lifecycleAsOf": "2021-12-14"
     },
     {
       "id": 1010,
@@ -188,7 +191,10 @@
       "latitude": 44.2992,
       "longitude": -120.8342,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.datacenterdynamics.com/en/news/facebooks-up-and-running-in-oregon-its-now-official/",
+      "lifecycleAsOf": "2011-04-15"
     },
     {
       "id": 1011,
@@ -204,7 +210,10 @@
       "latitude": 32.7555,
       "longitude": -97.3308,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.atmeta.com/2020/12/expanding-facebooks-fort-worth-data-center-by-approximately-170000-square-feet/",
+      "lifecycleAsOf": "2020-12-08"
     },
     {
       "id": 1012,
@@ -239,7 +248,10 @@
       "latitude": 41.1544,
       "longitude": -96.0422,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.atmeta.com/2022/07/keep-on-growing-sarpy-county/",
+      "lifecycleAsOf": "2022-07-28"
     },
     {
       "id": 1014,
@@ -290,7 +302,10 @@
       "latitude": 34.7304,
       "longitude": -86.5861,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.axios.com/local/huntsville/2026/10/22/meta-huntsville-data-center-electricity-alabama",
+      "lifecycleAsOf": "2026-10-22"
     },
     {
       "id": 1017,
@@ -306,7 +321,10 @@
       "latitude": 41.9295,
       "longitude": -88.7504,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.atmeta.com/2023/11/dekalb-we-are-online/",
+      "lifecycleAsOf": "2023-11-29"
     },
     {
       "id": 1018,
@@ -322,7 +340,10 @@
       "latitude": 37.5235,
       "longitude": -77.3153,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.atmeta.com/2020/08/henrico-county-we-are-online/",
+      "lifecycleAsOf": "2020-08-05"
     },
     {
       "id": 1019,
@@ -414,7 +435,10 @@
       "latitude": 36.0395,
       "longitude": -114.9817,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.google/locations/henderson-nevada/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1024,
@@ -449,7 +473,10 @@
       "latitude": 36.5298,
       "longitude": -87.3595,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.google/locations/tennessee/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1026,
@@ -465,7 +492,10 @@
       "latitude": 31.5226,
       "longitude": -87.3241,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://datacenters.google/locations/alabama/",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1027,
@@ -577,7 +607,10 @@
       "latitude": 36.6676,
       "longitude": -78.3875,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Virginia.pdf",
+      "lifecycleAsOf": "2025-11-05"
     },
     {
       "id": 1034,
@@ -593,7 +626,10 @@
       "latitude": 47.2343,
       "longitude": -119.8526,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Washington.pdf",
+      "lifecycleAsOf": "2026-10-15"
     },
     {
       "id": 1035,
@@ -609,7 +645,10 @@
       "latitude": 41.5772,
       "longitude": -93.7113,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Iowa.pdf",
+      "lifecycleAsOf": "2025-10-27"
     },
     {
       "id": 1036,
@@ -625,7 +664,10 @@
       "latitude": 29.4241,
       "longitude": -98.4936,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Texas.pdf",
+      "lifecycleAsOf": "2025-11-19"
     },
     {
       "id": 1037,
@@ -641,7 +683,10 @@
       "latitude": 41.14,
       "longitude": -104.8202,
       "facilityType": "hyperscale",
-      "gridOperator": "varies"
+      "gridOperator": "varies",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Wyoming.pdf",
+      "lifecycleAsOf": "2026-06-08"
     },
     {
       "id": 1038,
@@ -673,7 +718,10 @@
       "latitude": 33.4152,
       "longitude": -111.8315,
       "facilityType": "hyperscale",
-      "gridOperator": "WECC"
+      "gridOperator": "WECC",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.apple.com/environment/pdf/Apple_Environmental_Progress_Report_2026.pdf",
+      "lifecycleAsOf": "2026-04-16"
     },
     {
       "id": 1040,
@@ -689,7 +737,10 @@
       "latitude": 41.6117,
       "longitude": -93.8853,
       "facilityType": "hyperscale",
-      "gridOperator": "MISO"
+      "gridOperator": "MISO",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.waukee.org/1244/Data-Centers",
+      "lifecycleAsOf": "2026-12-16"
     },
     {
       "id": 1041,

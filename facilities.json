@@ -1503,15 +1503,15 @@
       "stateCode": "ND",
       "status": "online",
       "provider": "Applied Digital / CoreWeave",
-      "description": "AI and HPC campus leased to CoreWeave; 175MW live after Building 2 Phase I delivery, 400MW critical IT contracted at full build-out.",
+      "description": "AI and HPC campus leased to CoreWeave; 250MW live after Building 2 Phase II delivery (Oct 2026), 400MW critical IT contracted at full build-out.",
       "totalCapacityMw": 400.0,
       "latitude": 46.0028,
       "longitude": -98.527,
       "facilityType": "hyperscale",
       "gridOperator": "MISO",
       "lifecycleStatus": "operational",
-      "lifecycleSource": "https://www.datacenterdynamics.com/en/news/applied-digital-completes-second-building-at-north-dakota-data-center-campus/",
-      "lifecycleAsOf": "2026-07-02"
+      "lifecycleSource": "https://ir.applieddigital.com/news-events/press-releases/detail/161/applied-digital-brings-an-additional-75-mw-of-ai",
+      "lifecycleAsOf": "2026-10-02"
     },
     {
       "id": 3009,

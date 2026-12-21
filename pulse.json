@@ -1,7 +1,96 @@
 {
   "version": 1,
-  "updated": "2026-12-17T18:06:16Z",
+  "updated": "2026-12-21T21:19:37Z",
   "events": [
+    {
+      "id": "b582f95bd2103485",
+      "date": "2026-12-21",
+      "kind": "policy",
+      "title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+      "detail": "",
+      "builders": [
+        "Oracle"
+      ],
+      "stateCode": "NM",
+      "mw": 2500.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+      "policy": {
+        "status": "approved"
+      }
+    },
+    {
+      "id": "552eb79492a85308",
+      "date": "2026-12-21",
+      "kind": "grid",
+      "title": "Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus",
+      "detail": "",
+      "builders": [],
+      "stateCode": "TX",
+      "mw": 200.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus/"
+    },
+    {
+      "id": "478b34b1d3fbb4e0",
+      "date": "2026-12-21",
+      "kind": "announcement",
+      "title": "Inside Lambda’s $33 Billion Plan for a Gigawatt-Scale Alabama Data Center Campus",
+      "detail": "",
+      "builders": [
+        "Lambda"
+      ],
+      "stateCode": "AL",
+      "mw": null,
+      "facilityId": null,
+      "sourceName": "Data Center Frontier",
+      "sourceURL": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYUJqNHRTQlBRYVZxTTJudGpzaldtdTZHZncyVGRJWGN5M2dXYnM2V1VUeFpRNC1BTk1qVmFZMTFGV01IblowU1dfZmx3OGxJaWFWTGo1Zl9GR1NSYXQ1R1ZkZzExbERmeU4zcWNTaXB2ZnJTYm9KV0ZNWks2bzJaMjNjQzRjYUc4QktBMkdScFN1TnBtS3V1V1JjcWVsY1F5ZVA3VERZVHV3eVNta0JHZFBxcGpKQ2Q2aTlIT1Q1THYtSDdSTTZrdlYwNXVlTEdKbGxyaVIzT3o?oc=5"
+    },
+    {
+      "id": "2647bf5a20cdd912",
+      "date": "2026-12-21",
+      "kind": "announcement",
+      "title": "Mississippi’s AI Buildout Grows: CoreWeave Plans $6.1 Billion Data Center in Ellisville",
+      "detail": "",
+      "builders": [
+        "CoreWeave"
+      ],
+      "stateCode": "MS",
+      "mw": null,
+      "facilityId": null,
+      "sourceName": "DeSoto County News",
+      "sourceURL": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNWozNWVCOFJNd3hxMnJTazVza2M0MHk0MmMyaV9zbHh0RzREc18wd0xqVzRrUjJ5dGVISGV0aE01ZmxmSE5Rd2hsS1UxMzFUZVVxeXktY3YtOWgyVktqS2tOb0RJWXpoXzJzZGxGS21OdXlfYWVYMFJ5bm1QdlVERHQxaEZGQ3RYSlp5OUhUaTNzNmR0c0xKU0xkVjFzUDFkZVlGY0ZGQV9yZTN5ZXQwX2hfdzRpYnQ5amdrS1djajJGODYyc2t1Ui0wOENvQQ?oc=5"
+    },
+    {
+      "id": "f58f5901d0604f8e",
+      "date": "2026-12-21",
+      "kind": "announcement",
+      "title": "Louisiana Approves Seven Generation Units for Meta Data Center Expansion",
+      "detail": "",
+      "builders": [
+        "Meta"
+      ],
+      "stateCode": "LA",
+      "mw": null,
+      "facilityId": null,
+      "sourceName": "Broadband Breakfast",
+      "sourceURL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0lkMUNiZEtxWmgxY0RFSDEzd3lGR0xoODFXLS1aTzFWazhUSXJJaDNxVjlZM1pBSHRkNUdlRnBSN01rZklhV0JRdGdKSk81N05Ub1pZUWM5WVl5V0NUTE5lMTFsaDBaODJtVVdEZ2VMNEhWWkUwd1UyYlVlTVh6bk5uOUpiemt4V1pOeHh5NmV4dlI0aFE0Qm1uNWFHN1hHYWs4aWdUSQ?oc=5"
+    },
+    {
+      "id": "db4a4af0d9f6f5f9",
+      "date": "2026-12-18",
+      "kind": "announcement",
+      "title": "Victorville Exploring 400-Megawatt Data Center on 140 Acres at Southern California Logistics Airport",
+      "detail": "",
+      "builders": [],
+      "stateCode": "CA",
+      "mw": 400.0,
+      "facilityId": null,
+      "sourceName": "VVNG",
+      "sourceURL": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHNMVTFCYy1MY0Vtd0FhSHJWVG1jUHZZUERyeldLMHBVYkpWTnppMXNkREp4ellhamRhMXBpNFNQVGdrbG51ZGpJQUdVcGhmN2h1QXFJd21HajVYWVFpdExzemhMMDdvZU9XaDVkeHBHa2psUmhZcHlaNmdQVWFfbWJhV3NBcWdFQlBvT1NwdVp5UzhqbXQ5RE9zTFRHSGpOWWstZi1CWlRLVDNCOWhoX21veW5iVFA1Y29Ndmwxbw?oc=5"
+    },
     {
       "id": "afdb156a5cc3fc2f",
       "date": "2026-12-17",
@@ -1600,84 +1689,6 @@
       "facilityId": null,
       "sourceName": "Pulse 2.0",
       "sourceURL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVM0YWJOeENCQS1vWlk1RkxfdjY0T2pRaG8zMTFlRWtnaVFwMHprWkppcGdXREJnQU5oLVBlZU1CekRKSXQ1YUR2REh0bGdocHJITW43Mk9CM0FZRFEyYVRNR0h0RFp5dkJuYXVrSDJNcnlUcmVaUTIyYWo3RGR5WHBhamdhekpvbGlwNURYeUdQc3JQNkkzT0pYWDBMU1k?oc=5"
-    },
-    {
-      "id": "09c3dfec298a213a",
-      "date": "2026-10-12",
-      "kind": "announcement",
-      "title": "Echion partners with Proper Voltage to develop 1.6MW UPS for AI data centers",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 1.6,
-      "facilityId": null,
-      "sourceName": "Data Center Dynamics",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaDI4MkV0RHFpTS1yUDMyQ3AtbV95aW1SR0pyUFVzY2NfSWczUHplc0lrUWh0U3RvOUhrX1k1Q3dyc3Vuak5xUGw0ejZKMVBKXzI4bFUxWDQtc2JaR3NIZ3dNY0lfSzMwTGxDbGJGRWVFREV0ZG9rY21ZNE5LLUU1OWhmS0czTUtNWWpVTDRNcEFUaGRSWUNtQlFETnFES1M0ZmZCcm0zd293dnBiNW5pX2hIdjhVY2hWdGdR?oc=5"
-    },
-    {
-      "id": "c2d90dc36b8b8a66",
-      "date": "2026-10-12",
-      "kind": "announcement",
-      "title": "FiveNines Group and Nexus Core Systems partner on 20MW data center in Morocco",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 20.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/fivenines-group-and-nexus-core-systems-partner-on-20mw-data-center-in-morocco/"
-    },
-    {
-      "id": "1af365579267993b",
-      "date": "2026-10-09",
-      "kind": "announcement",
-      "title": "ThisWay Global to Convert Bankrupt RELLIS Site into 73 MW AI Hub",
-      "detail": "",
-      "builders": [],
-      "stateCode": "TX",
-      "mw": 73.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterknowledge.com/ai-data-centers/thisway-global-to-convert-bankrupt-rellis-site-into-73-mw-ai-hub"
-    },
-    {
-      "id": "b26fb40895461efb",
-      "date": "2026-10-09",
-      "kind": "announcement",
-      "title": "Nyab wins contract for 200-megawatt Finnish data center project",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 200.0,
-      "facilityId": null,
-      "sourceName": "marketscreener.com",
-      "sourceURL": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmw2N0FQTEtFQU1TQzRiUHViczM1QW9vMnZ1V0M4bWt4LU81NzFRaWxxSlJHXzgwM3k2dGFtS0ZjN25GNmo5ZVY3TXBSZXpjeVVxeGFuMFhZakVZLU16cFZ4Y212cjFNdjF4RmJNOXN2dWdWbU83WmdKSkotbkRUTXhYcnhDeUJnSHJFNjNnLTltUjEwZGVYZUxBWTZlWFJzbWFrRFdRUW5tdUc2cFJFd0t6Mm0wZWc?oc=5"
-    },
-    {
-      "id": "6a0a2b4a99e5367a",
-      "date": "2026-10-08",
-      "kind": "grid",
-      "title": "Public hearing draws some support and plenty of opposition to 500-megawatt power plant for data center",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 500.0,
-      "facilityId": null,
-      "sourceName": "The Reporting Project",
-      "sourceURL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcURmNGxlb3pBTTJTNmlIWWJVa0JTZVExLWtCekRiUDJyZmR6bElzNTVKOXpTZC1tRUpYR0xJQ0pMc2I3NjFFT2RNWWJNaWtucU1XdTNBc2ZlNXdueEw4LVA1Ui05ejVldjhycXFNSjBZYjBkV0tzcHlfWFNlRzFVSm1pQV91dzJlTGtYdkMzUktYRHFtLUw4RHU2aVFrSXJYQVZ2NkZpMi16MFBWSnJMQjU5eXFieExVRlczWU9ubDlPbHlUd29hdE1qSWREUVZ6aEs5Ti1B?oc=5"
-    },
-    {
-      "id": "73f55f4cf8fd3abe",
-      "date": "2026-10-08",
-      "kind": "announcement",
-      "title": "CDC’s 1.4-Gigawatt Data Center Plan Runs Into Local Pushback",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 1400.0,
-      "facilityId": null,
-      "sourceName": "Finimize",
-      "sourceURL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVEw0MlpMSUpIb3BXTERra0ZUV0lLQUxrdUJwYk04M2xyUnlRdnRqYWlhQ19WbnlpRlpjOUVaUUREcHdvakhvbDNlS1JTNjhyemNvOWx6eXdISmJuQjI1b2J3bV9nU0RPMkhySUdtcGhSWGxweUpJMWx3VEl5ejJRWnVvcHJ6bWFJclVuZmRaUUM?oc=5"
     }
   ]
 }

@@ -1,7 +1,50 @@
 {
   "version": 1,
-  "updated": "2026-12-21T21:19:37Z",
+  "updated": "2026-12-23T00:58:53Z",
   "events": [
+    {
+      "id": "225b1938fb539656",
+      "date": "2026-12-22",
+      "kind": "grid",
+      "title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 1000.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/"
+    },
+    {
+      "id": "d2ce63f6adb4ab69",
+      "date": "2026-12-22",
+      "kind": "grid",
+      "title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+      "detail": "",
+      "builders": [
+        "Meta"
+      ],
+      "stateCode": "NM",
+      "mw": 150.0,
+      "facilityId": 1012,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/"
+    },
+    {
+      "id": "09e6b9b432a06b95",
+      "date": "2026-12-21",
+      "kind": "grid",
+      "title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "detail": "",
+      "builders": [
+        "Amazon"
+      ],
+      "stateCode": "PA",
+      "mw": 960.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/"
+    },
     {
       "id": "b582f95bd2103485",
       "date": "2026-12-21",
@@ -77,6 +120,34 @@
       "facilityId": null,
       "sourceName": "Broadband Breakfast",
       "sourceURL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0lkMUNiZEtxWmgxY0RFSDEzd3lGR0xoODFXLS1aTzFWazhUSXJJaDNxVjlZM1pBSHRkNUdlRnBSN01rZklhV0JRdGdKSk81N05Ub1pZUWM5WVl5V0NUTE5lMTFsaDBaODJtVVdEZ2VMNEhWWkUwd1UyYlVlTVh6bk5uOUpiemt4V1pOeHh5NmV4dlI0aFE0Qm1uNWFHN1hHYWs4aWdUSQ?oc=5"
+    },
+    {
+      "id": "586d793195dedc20",
+      "date": "2026-12-18",
+      "kind": "milestone",
+      "title": "Applied Digital adds 25MW of capacity at North Dakota campuses",
+      "detail": "",
+      "builders": [],
+      "stateCode": "ND",
+      "mw": 25.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/applied-digital-adds-25mw-of-capacity-at-north-dakota-campuses/"
+    },
+    {
+      "id": "377d0272a467da81",
+      "date": "2026-12-18",
+      "kind": "announcement",
+      "title": "Apple files to build second data center in Waukee, Iowa",
+      "detail": "",
+      "builders": [
+        "Apple"
+      ],
+      "stateCode": "IA",
+      "mw": null,
+      "facilityId": 1040,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/apple-files-to-build-second-data-center-in-waukee-iowa/"
     },
     {
       "id": "db4a4af0d9f6f5f9",
@@ -1620,75 +1691,6 @@
       "facilityId": null,
       "sourceName": null,
       "sourceURL": "https://www.datacenterdynamics.com/en/news/meta-named-as-company-behind-3000-acre-data-center-project-in-mason-county-kentucky/"
-    },
-    {
-      "id": "73af2c1c1b2a8a90",
-      "date": "2026-10-15",
-      "kind": "announcement",
-      "title": "Massive Google data center approved in Wayne County despite residents’ opposition",
-      "detail": "",
-      "builders": [
-        "Google"
-      ],
-      "stateCode": null,
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "MLive.com",
-      "sourceURL": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb2pvUThmQm5XLTBoeXpqYWtUM0d6VTNaV2hOSGJUMjN4aHhBSjZSYUZGcHlGSEQ2UWNBSTZrU3BBaE9vZHExcWg4UU9MN01fMndySkVrcFFDRWdieEdUOHdxWEtNNnU3NWt2QW5HMGlUYWF4LUQzTURqZk15Z1JVQVZmOGQwSk92dmkwYWs3dWROYnY5M3RWdS1HZnAtSlc4a05uVUVsQmJOaWVaaVJ0bXVRS1hRcFMxSnM4akVjOTJkVUhPTUJv?oc=5"
-    },
-    {
-      "id": "082ec4dd102b2589",
-      "date": "2026-10-15",
-      "kind": "announcement",
-      "title": "The Midterm Battle over Data Centers: Memphis House Candidate Justin Pearson Fights Elon Musk’s xAI",
-      "detail": "",
-      "builders": [
-        "xAI"
-      ],
-      "stateCode": null,
-      "mw": null,
-      "facilityId": null,
-      "sourceName": "Democracy Now!",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnN0M3ZzA1Slo4Nm1RcEVSNzRBLWctTUlRX3dQenpTSThLS3k2dlo2T3lYZHVmTmdwSURqMmpMOS1aOF9KRHhmTk9wT0dSdUJlZUdNazRnMVJ4ODlXTWlyRjBKSzNKemoxVWc?oc=5"
-    },
-    {
-      "id": "8afe3cbb535bda1c",
-      "date": "2026-10-14",
-      "kind": "announcement",
-      "title": "Big Watt, PowerHouse secure 1 GW Texas data center approval",
-      "detail": "",
-      "builders": [],
-      "stateCode": "TX",
-      "mw": 1000.0,
-      "facilityId": null,
-      "sourceName": "ET Datacenters",
-      "sourceURL": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQLWlXaWdwdzhYNjdTMWpsMEM1bUc4STJMX1lUeUVkMVJ5OGVGNXF5eFlVSWM5RTJMSS1sUm9tcGJvN21sV2VON0s2ZFRPbkpqWjVBb0Z0M0lwNTdXVXhCbVNjMm5SemVVN0hzS3NEYzJudHJjWmpkYzN6NkdCT2ttLUNZYV9Hc0s0UWxSSEptUlhyazl5dk5FdUlJeWpaLS1PZjU3cE5pY3M4WDFUVmZldDdHSkZ0a2RkWVp4NWM5NVZJOGozeGRDb0ZTc1otcHpuc091cGg1U2dqbjU0MlJZckl0aHdCdzlhNmoxVlVBZjhwLTRjYmxpTEFPNEtVNFhyMjFmVmJseHZPREdHd3llb0g2V09Ua1R1REVFcdIB6wFBVV95cUxOQ045R1Z1OU5Oa3l4MDNRVFF6MGtmajEyQUUtNVVrbFU2a3o2TzJyS3pxZXUzMm1LdjVQWkRnRkhxUU5jQWhOWmdIUTVxM3hMMWVyM3ZUbW1WV0hQdXRuRk9DdzdZQlNHN0N3dkdFbElybFAzbDljVE41YXluLXR3MmZEOWpha0tHWERhYUhXVWlhZVltTksxc0FmbDloTzRuaVJSMTNNVnJmcDhRUTh0UkNhR2dSSGVqUFBKeE1QcE1CQTNIbTRjTnN1XzdUam1nc1huQmhGVjhPeWI3V2k0Q0U4UF9TV21PNHdV?oc=5"
-    },
-    {
-      "id": "f1dbff21484754ba",
-      "date": "2026-10-14",
-      "kind": "announcement",
-      "title": "Developer submits 2 options for 2.1-gigawatt Slate Belt data center campus",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 2100.0,
-      "facilityId": null,
-      "sourceName": "LehighValleyLive.com",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1ExdGtZb0poeWpUZkZtaDRPTmJtWUhvcER5cWNDQmVGUWk0M0RwQkQwS1pzNndjZnQ5TlIyTkFYSlR3QVN2dzJQMU56aE4ycmlOd2JzRUFTdmZWd0p0NFhoZWNVMy10c3RQVlRVNGFFaGFkUDFWaVpjWjRtbXpFZzZMTE5xVmZNdzlLOGYzTzhDQkl2enQyTEZhR2ZoLUtrVGJoNVVWZWdZZ3lSdXduMzJRRVBXNXdIMUtVZlZQVERvbUstdjZUcUp3?oc=5"
-    },
-    {
-      "id": "a18d0bc3f6af9357",
-      "date": "2026-10-12",
-      "kind": "announcement",
-      "title": "Hunt Properties Says 150-Megawatt Midwest AI Data Center Lease Nears Execution",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 150.0,
-      "facilityId": null,
-      "sourceName": "Pulse 2.0",
-      "sourceURL": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVM0YWJOeENCQS1vWlk1RkxfdjY0T2pRaG8zMTFlRWtnaVFwMHprWkppcGdXREJnQU5oLVBlZU1CekRKSXQ1YUR2REh0bGdocHJITW43Mk9CM0FZRFEyYVRNR0h0RFp5dkJuYXVrSDJNcnlUcmVaUTIyYWo3RGR5WHBhamdhekpvbGlwNURYeUdQc3JQNkkzT0pYWDBMU1k?oc=5"
     }
   ]
 }

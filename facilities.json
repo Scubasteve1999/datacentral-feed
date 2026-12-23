@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-16T00:00:00Z",
-  "asOfLabel": "Dec 16, 2026",
+  "updated": "2026-12-22T00:00:00Z",
+  "asOfLabel": "Dec 22, 2026",
   "sites": [
     {
       "id": 1001,
@@ -145,7 +145,7 @@
       "city": "Southaven",
       "stateName": "Mississippi",
       "stateCode": "MS",
-      "status": "building",
+      "status": "online",
       "tier": 4,
       "provider": "xAI",
       "description": "$20B+ Mississippi expansion announced for 2026.",
@@ -156,7 +156,10 @@
       "gpuType": "NVIDIA H100",
       "gpuCount": 150000,
       "coolingType": "Liquid Direct-to-Chip",
-      "gridOperator": "TVA"
+      "gridOperator": "TVA",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://desotocountynews.com/desoto-county-news/colossus-2-tva-connection-southaven/",
+      "lifecycleAsOf": "2026-12-03"
     },
     {
       "id": 1009,
@@ -501,102 +504,6 @@
       "lifecycleAsOf": "2026-12-16"
     },
     {
-      "id": 1027,
-      "name": "AWS US-East \u2014 Sterling",
-      "city": "Sterling",
-      "stateName": "Virginia",
-      "stateCode": "VA",
-      "status": "online",
-      "tier": 4,
-      "provider": "AWS",
-      "description": "Amazon Web Services region \u2014 Sterling.",
-      "totalCapacityMw": 250.0,
-      "latitude": 39.0066,
-      "longitude": -77.4296,
-      "facilityType": "hyperscale",
-      "gridOperator": "PJM"
-    },
-    {
-      "id": 1028,
-      "name": "AWS US-East \u2014 Ashburn",
-      "city": "Ashburn",
-      "stateName": "Virginia",
-      "stateCode": "VA",
-      "status": "online",
-      "tier": 4,
-      "provider": "AWS",
-      "description": "Amazon Web Services region \u2014 Ashburn.",
-      "totalCapacityMw": 220.0,
-      "latitude": 39.0438,
-      "longitude": -77.4874,
-      "facilityType": "hyperscale",
-      "gridOperator": "PJM"
-    },
-    {
-      "id": 1029,
-      "name": "AWS US-West \u2014 Boardman",
-      "city": "Boardman",
-      "stateName": "Oregon",
-      "stateCode": "OR",
-      "status": "online",
-      "tier": 4,
-      "provider": "AWS",
-      "description": "Amazon Web Services region \u2014 Boardman.",
-      "totalCapacityMw": 200.0,
-      "latitude": 45.8399,
-      "longitude": -119.7006,
-      "facilityType": "hyperscale",
-      "gridOperator": "BPA"
-    },
-    {
-      "id": 1030,
-      "name": "AWS US-East \u2014 Columbus",
-      "city": "Columbus",
-      "stateName": "Ohio",
-      "stateCode": "OH",
-      "status": "online",
-      "tier": 4,
-      "provider": "AWS",
-      "description": "Amazon Web Services region \u2014 Columbus.",
-      "totalCapacityMw": 180.0,
-      "latitude": 39.9612,
-      "longitude": -82.9988,
-      "facilityType": "hyperscale",
-      "gridOperator": "PJM"
-    },
-    {
-      "id": 1031,
-      "name": "AWS US-East \u2014 Dublin",
-      "city": "Dublin",
-      "stateName": "Ohio",
-      "stateCode": "OH",
-      "status": "online",
-      "tier": 4,
-      "provider": "AWS",
-      "description": "Amazon Web Services region \u2014 Dublin.",
-      "totalCapacityMw": 160.0,
-      "latitude": 40.0992,
-      "longitude": -83.1141,
-      "facilityType": "hyperscale",
-      "gridOperator": "PJM"
-    },
-    {
-      "id": 1032,
-      "name": "AWS GovCloud \u2014 Herndon",
-      "city": "Herndon",
-      "stateName": "Virginia",
-      "stateCode": "VA",
-      "status": "online",
-      "tier": 4,
-      "provider": "AWS",
-      "description": "Amazon Web Services region \u2014 Herndon.",
-      "totalCapacityMw": 120.0,
-      "latitude": 38.9696,
-      "longitude": -77.3861,
-      "facilityType": "hyperscale",
-      "gridOperator": "PJM"
-    },
-    {
       "id": 1033,
       "name": "Azure Boydton",
       "city": "Boydton",
@@ -779,7 +686,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 61.2181,
       "longitude": -149.9003,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.gci.com/business/products/managed-services/data-center-colocation",
+      "lifecycleAsOf": "2026-12-22"
     },
     {
       "id": 1045,
@@ -863,10 +773,13 @@
       "tier": 3,
       "provider": "QTS",
       "description": "QTS facility in Overland Park, Kansas.",
-      "totalCapacityMw": 25.0,
+      "totalCapacityMw": 0.2,
       "latitude": 38.9822,
       "longitude": -94.6708,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.datacenterdynamics.com/en/news/qts-leases-kansas-city-building-for-new-data-center/",
+      "lifecycleAsOf": "2025-03-19"
     },
     {
       "id": 1051,
@@ -881,22 +794,10 @@
       "totalCapacityMw": 25.0,
       "latitude": 38.2527,
       "longitude": -85.7585,
-      "facilityType": "traditional"
-    },
-    {
-      "id": 1053,
-      "name": "Great Works Internet \u2014 Portland",
-      "city": "Portland",
-      "stateName": "Maine",
-      "stateCode": "ME",
-      "status": "online",
-      "tier": 3,
-      "provider": "Great Works Internet",
-      "description": "Great Works Internet facility in Portland, Maine.",
-      "totalCapacityMw": 25.0,
-      "latitude": 43.6591,
-      "longitude": -70.2568,
-      "facilityType": "traditional"
+      "facilityType": "traditional",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://assets.lumen.com/is/content/Lumen/colocation-location-data-sheet",
+      "lifecycleAsOf": "2026-12-22"
     },
     {
       "id": 1054,
@@ -1043,21 +944,6 @@
       "lifecycleAsOf": "2026-12-16"
     },
     {
-      "id": 1065,
-      "name": "Liberty Networks \u2014 San Juan",
-      "city": "San Juan",
-      "stateName": "Puerto Rico",
-      "stateCode": "PR",
-      "status": "online",
-      "tier": 3,
-      "provider": "Liberty Networks",
-      "description": "Liberty Networks facility in San Juan, Puerto Rico.",
-      "totalCapacityMw": 25.0,
-      "latitude": 18.4655,
-      "longitude": -66.1057,
-      "facilityType": "traditional"
-    },
-    {
       "id": 1066,
       "name": "GTA GU1 & GU2 \u2014 Piti",
       "city": "Piti",
@@ -1074,21 +960,6 @@
       "lifecycleStatus": "operational",
       "lifecycleSource": "https://www.gta.net/data-center",
       "lifecycleAsOf": "2026-12-16"
-    },
-    {
-      "id": 1069,
-      "name": "IT&E \u2014 Saipan",
-      "city": "Saipan",
-      "stateName": "Northern Mariana Islands",
-      "stateCode": "MP",
-      "status": "online",
-      "tier": 3,
-      "provider": "IT&E",
-      "description": "IT&E facility in Saipan, Northern Mariana Islands.",
-      "totalCapacityMw": 25.0,
-      "latitude": 15.185,
-      "longitude": 145.7467,
-      "facilityType": "traditional"
     },
     {
       "id": 1070,
@@ -1415,22 +1286,6 @@
       "lifecycleAsOf": "2026-12-16"
     },
     {
-      "id": 1091,
-      "name": "QTS Kansas City Metro",
-      "city": "Kansas City",
-      "stateName": "Missouri",
-      "stateCode": "MO",
-      "status": "online",
-      "tier": 3,
-      "provider": "QTS",
-      "description": "Central US latency hub between coasts.",
-      "totalCapacityMw": 40.0,
-      "latitude": 39.0997,
-      "longitude": -94.5786,
-      "facilityType": "traditional",
-      "gridOperator": "SPP"
-    },
-    {
       "id": 3001,
       "name": "Valor Energy Youngstown",
       "city": "Youngstown",
@@ -1452,12 +1307,15 @@
       "city": "Alpharetta",
       "stateName": "Georgia",
       "stateCode": "GA",
-      "status": "building",
+      "status": "online",
       "provider": "Carrier Connect",
       "totalCapacityMw": 4.0,
       "latitude": 34.096716,
       "longitude": -84.237172,
-      "facilityType": "hyperscale"
+      "facilityType": "hyperscale",
+      "lifecycleStatus": "operational",
+      "lifecycleSource": "https://www.datacenterdynamics.com/en/news/carrier-connect-leases-4mw-data-center-in-alpharetta-georgia/",
+      "lifecycleAsOf": "2026-10-16"
     },
     {
       "id": 3003,

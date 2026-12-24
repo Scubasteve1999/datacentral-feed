@@ -1,7 +1,77 @@
 {
   "version": 1,
-  "updated": "2026-12-23T00:58:53Z",
+  "updated": "2026-12-24T19:17:23Z",
   "events": [
+    {
+      "id": "8f3e0cadd5cd4fc4",
+      "date": "2026-12-24",
+      "kind": "grid",
+      "title": "PJM Auction Falls 16.3 GW Short of Needed Power as Data Center Demand Grows",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 16300.0,
+      "facilityId": null,
+      "sourceName": "Data Center Knowledge",
+      "sourceURL": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYlFNbmNlaThua3piSEVUbjdYbTNZdlV4N0RVU2ZBTU9fdW10cmdnMTFCcVk5cExhM2FZekN1dUVabXl0N1JHNVh2ZnU0UGw2R0NTWkN0c0Y5R042WE9nSk1GNHVHd3NpVXB2OE5YXzBMRmQzVW53bGNtV0hZNDJKUmRWajh6VjFUVmZQRE5MVnpoTFJZOW8wUG9OS3ZJZTZiTE95MkRDRnZoQ1NVZUE5TUlmTmJKMVJ2M0dvTjd6SnVLczZZblE?oc=5"
+    },
+    {
+      "id": "37e1e84c7b239c47",
+      "date": "2026-12-23",
+      "kind": "announcement",
+      "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "detail": "",
+      "builders": [
+        "CoreWeave"
+      ],
+      "stateCode": "MS",
+      "mw": 140.0,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/"
+    },
+    {
+      "id": "bb4ad167c9842f5a",
+      "date": "2026-12-23",
+      "kind": "policy",
+      "title": "Chilton County to consider tax breaks for proposed 250-megawatt data center in Jemison",
+      "detail": "",
+      "builders": [],
+      "stateCode": "AL",
+      "mw": 250.0,
+      "facilityId": null,
+      "sourceName": "Alabama's 42",
+      "sourceURL": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1h0V1RYS1gyX21JMGx0Z0laY0RwU05MQS1Rc01yOUMzZlBDV3NVSnRrNEJzV2ktZnlRLU45Z0I0UnRSUnJzd2dDREJnbkZXZm9xTVVTSnhDQV9lNUt3U0VmOUlZb1B0V1N5bVpiQmZUd3phV3M0bXd1d3MwUi03QlJoQi0yZkVlQjRUMEFxYU85OVlWeGVhTmtfenh5R2taQjR4QkRUYlNhNjZjU2xrN2l4Tm12SWVWZy12OWZSSnIwdnfSAcgBQVVfeXFMTU9lLUJuc1lOUHQ3bDJwcUdmU0lrcHN1bjFza0NuQVA0SkFmY0tLdERfM0xzZGo2dkNjWjhLMnFPY1pSYkhzRjRpckd4RWNzM2FJclMzbnRBdE9FVVhqdDBoczJQQ1diTjV1aEVManZEeFE2VkRfSzE4dFQ3S2x3LWhDa19ZM0xDZnBoQjMySWlzclZzOE5yNV9RSDBzb1BQOVBhSWJOOHRydWdRaWhVLUE1M0t4bEVvY24zMW9yb1JrM3BzQUhfTHc?oc=5",
+      "policy": {
+        "status": "introduced"
+      }
+    },
+    {
+      "id": "d956aa78f06b96b5",
+      "date": "2026-12-23",
+      "kind": "announcement",
+      "title": "eBay plans 24.9MW data center in Carson City, Nevada",
+      "detail": "",
+      "builders": [],
+      "stateCode": "NV",
+      "mw": 24.9,
+      "facilityId": null,
+      "sourceName": null,
+      "sourceURL": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/"
+    },
+    {
+      "id": "17338d8a7dd0b7d1",
+      "date": "2026-12-23",
+      "kind": "announcement",
+      "title": "eBay Plans 24.9-Megawatt Carson City Data Center With Waterless Cooling",
+      "detail": "",
+      "builders": [],
+      "stateCode": null,
+      "mw": 24.9,
+      "facilityId": null,
+      "sourceName": "Broadband Breakfast",
+      "sourceURL": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFBDWEZRd1BTbGNhTWh4U2szZ2dnVGhmVG9kbjJRLUJubmhKb1l0TnZHVEJyd3RQS2Vtam84cE4xcWJIdklhcHdJRXFmTnd6TUNtWHIwdkRQZnQ5bm1zMmdVYXlUeEd3NGdjRDdyQXVhRG4zUl9VZHJkX1M3THRSTGJLY2lSU2VBSVBZNnBNWldzclVKbWV3QjA5bHJ2WlpXYjVqTFB3?oc=5"
+    },
     {
       "id": "225b1938fb539656",
       "date": "2026-12-22",
@@ -29,6 +99,21 @@
       "facilityId": 1012,
       "sourceName": null,
       "sourceURL": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/"
+    },
+    {
+      "id": "69d5817a56d2766c",
+      "date": "2026-12-21",
+      "kind": "announcement",
+      "title": "CoreWeave announces 140-megawatt data center in Ellisville",
+      "detail": "",
+      "builders": [
+        "CoreWeave"
+      ],
+      "stateCode": null,
+      "mw": 140.0,
+      "facilityId": null,
+      "sourceName": "WDAM-TV",
+      "sourceURL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmw5MUp4cUthQzN6dVRQUmx6ZjFBN2VvQ1VuUEVfX2pIREJJQnBuMl80VGdMWS1uc0VrSC1yQmFNOU9lRkdXbW5iOHVqS3duWGRFMlRYQ0ZiTG9WX1B5N2diOUEtUFNHU2ZKTXJyYk5aMGhjajZFLTZjMmNodE1fMVNESHdpbmtrX09lNmVjcHN3SHhqR3ZqOC1B?oc=5"
     },
     {
       "id": "09e6b9b432a06b95",
@@ -1607,90 +1692,6 @@
       "facilityId": null,
       "sourceName": null,
       "sourceURL": "https://www.datacenterdynamics.com/en/news/400mw-data-center-eyed-at-old-navy-cyber-site-in-san-diego-california/"
-    },
-    {
-      "id": "de27ca7680db9839",
-      "date": "2026-10-19",
-      "kind": "announcement",
-      "title": "Valor Energy acquires computing site in Youngstown, Ohio",
-      "detail": "",
-      "builders": [],
-      "stateCode": "OH",
-      "mw": 18.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/valor-energy-acquires-computing-site-in-youngstown-ohio/"
-    },
-    {
-      "id": "1d0d2bbfe755fefd",
-      "date": "2026-10-19",
-      "kind": "announcement",
-      "title": "Carrier Connect secures customer for 4MW data center outside Atlanta, Georgia",
-      "detail": "",
-      "builders": [],
-      "stateCode": "GA",
-      "mw": 4.0,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/carrier-connect-secures-customer-for-4mw-data-center-outside-atlanta-georgia/"
-    },
-    {
-      "id": "dba92ee88030c433",
-      "date": "2026-10-19",
-      "kind": "announcement",
-      "title": "Türkiye breaks ground on massive 22-megawatt data center project",
-      "detail": "",
-      "builders": [],
-      "stateCode": null,
-      "mw": 22.0,
-      "facilityId": null,
-      "sourceName": "Anadolu Ajansı",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDdOTDdsMFNUTjNZRWNNX0RycDBxR3lqVUo3ZERyN3Y5YVlPSkRoWk1sRFlMUkJ0UEdLMGItN1g1dVhmc1B0QjZvTEx5aEphdFljM0QzMWl6eWw5WThjTFNpM3B6YXAtNTBIUFUtN3lac1FHMkFPRGhaOFpvTm9CNXp0T2N3UUxiU1dwenE4NWpiTUQtR2pZMlE4NTVEUUh5T1pTN1pOcWg?oc=5"
-    },
-    {
-      "id": "ecc27986c546588e",
-      "date": "2026-10-19",
-      "kind": "announcement",
-      "title": "Google explores data center site in Roanoke County, Virginia",
-      "detail": "",
-      "builders": [
-        "Google"
-      ],
-      "stateCode": "VA",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/google-explores-data-center-site-in-roanoke-county-virginia/"
-    },
-    {
-      "id": "156a54dbfdc8ff85",
-      "date": "2026-10-17",
-      "kind": "announcement",
-      "title": "Anthropic Leases 95-Megawatt Phase of Nova Scotia Data Center",
-      "detail": "",
-      "builders": [
-        "Anthropic"
-      ],
-      "stateCode": null,
-      "mw": 95.0,
-      "facilityId": null,
-      "sourceName": "www.tokenpost.com",
-      "sourceURL": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiSnNZR2trY2ItalZ5aW9ncUhpN2hwYngtUW5Na3NXOUpXTGRsN3FYQlBKQXdsdHVKY2Q2UER1NVhLa0xabTFJZTNwQzBiWTFKOUhuaXEzdURBaGs?oc=5"
-    },
-    {
-      "id": "747c5b27c2a4251c",
-      "date": "2026-10-15",
-      "kind": "policy",
-      "title": "Meta named as company behind 3,000 acre data center project in Mason County, Kentucky",
-      "detail": "",
-      "builders": [
-        "Meta"
-      ],
-      "stateCode": "KY",
-      "mw": null,
-      "facilityId": null,
-      "sourceName": null,
-      "sourceURL": "https://www.datacenterdynamics.com/en/news/meta-named-as-company-behind-3000-acre-data-center-project-in-mason-county-kentucky/"
     }
   ]
 }

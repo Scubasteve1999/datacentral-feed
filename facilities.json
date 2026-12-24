@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-22T00:00:00Z",
-  "asOfLabel": "Dec 22, 2026",
+  "updated": "2026-12-24T19:17:21Z",
+  "asOfLabel": "Dec 24, 2026",
   "sites": [
     {
       "id": 1001,
@@ -1406,6 +1406,19 @@
       "lifecycleStatus": "announced",
       "lifecycleSource": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
       "lifecycleAsOf": "2026-07-22"
+    },
+    {
+      "id": 3011,
+      "name": "CoreWeave Ellisville",
+      "city": "Ellisville",
+      "stateName": "Mississippi",
+      "stateCode": "MS",
+      "status": "building",
+      "provider": "CoreWeave",
+      "totalCapacityMw": 140.0,
+      "latitude": 31.6048,
+      "longitude": -89.1956,
+      "facilityType": "hyperscale"
     }
   ],
   "aiCampuses": []
